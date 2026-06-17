@@ -1,0 +1,1682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 1: Introduction to Accounting + GAAP — FinanceMaster</title>
+    <meta name="description" content="Learn accounting foundations, double-entry system, GAAP principles, and fraud cases">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="main-nav">
+        <a href="index.html" class="nav-brand"><span class="brand-icon">📊</span> FinanceMaster</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="unit1.html">Unit 1</a>
+            <a href="unit2.html">Unit 2</a>
+            <a href="unit3.html">Unit 3</a>
+            <a href="unit4.html">Unit 4</a>
+            <a href="unit5.html">Unit 5</a>
+        </div>
+        <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html">Home</a><a href="unit1.html">Unit 1</a><a href="unit2.html">Unit 2</a><a href="unit3.html">Unit 3</a><a href="unit4.html">Unit 4</a><a href="unit5.html">Unit 5</a>
+    </div>
+
+    <section class="unit-hero" style="background: linear-gradient(135deg, #1a1040, #2a1060);">
+        <div class="hero-content">
+            <span class="unit-badge">Unit 1</span>
+            <h1>Introduction to Accounting + GAAP</h1>
+            <p>Master the language of business from foundations to fraud detection</p>
+        </div>
+    </section>
+
+    <main class="content-wrapper">
+
+        <!-- ═══════════════════════════════════════════════════════════════ -->
+        <!-- MODULE A — ACCOUNTING FOUNDATIONS                              -->
+        <!-- ═══════════════════════════════════════════════════════════════ -->
+        <section class="module-section" id="module-a">
+            <div class="module-header" onclick="toggleModule('module-a-content')">
+                <h2><span class="module-icon">📚</span> Module A — Accounting Foundations</h2>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="module-content" id="module-a-content">
+
+                <!-- ── A1: Why Accounting Exists ── -->
+                <div class="topic-card">
+                    <h3 class="topic-title">A1: Why Accounting Exists</h3>
+                    <div class="topic-body">
+                        <div class="info-box eli5">
+                            <h4>🎯 Simple Explanation</h4>
+                            <p>Imagine you run a lemonade stand. On Monday you buy lemons for ₹50, sugar for ₹30, and cups for ₹20. You sell 40 cups at ₹5 each, making ₹200. Your mom asks, "Did you make money?" Without writing things down, you'd guess. But with a simple notebook — ₹200 earned minus ₹100 spent = ₹100 profit — you know exactly where you stand. That notebook is accounting. Now imagine you have 100 lemonade stands across the city, each buying different supplies, paying different workers, with some customers paying later. Without a system to track all of this, chaos ensues. Accounting is that system — a structured way of recording, organizing, and reporting every financial transaction so that anyone can look at the numbers and understand exactly what happened.</p>
+                        </div>
+                        <div class="info-box university">
+                            <h4>🎓 University-Level</h4>
+                            <p>Accounting is formally defined as an <strong>information system that identifies, records, and communicates economic events of an organization to interested users</strong>. The American Accounting Association (AAA) defines it as "the process of identifying, measuring, and communicating economic information to permit informed judgments and decisions by users of the information." This definition reveals three critical functions: (1) <strong>Identification</strong> — determining which events are economic transactions that should be recorded; (2) <strong>Measurement</strong> — quantifying those transactions in monetary terms; and (3) <strong>Communication</strong> — preparing and distributing financial reports to stakeholders.</p>
+                            <p>Accounting serves as the fundamental language of business. Just as a physician needs medical terminology to communicate diagnoses, business professionals need accounting to communicate financial health. Without accounting, capital markets could not function — investors would have no basis for valuing companies, banks couldn't assess creditworthiness, and governments couldn't levy fair taxes. The discipline rests on a framework of principles, standards, and conventions that have evolved over centuries to ensure reliability, comparability, and transparency in financial reporting.</p>
+                        </div>
+                        <div class="info-box example">
+                            <h4>🏢 Real Company: Amazon</h4>
+                            <p>Amazon (AMZN) reported <strong>$514 billion in net revenue</strong> for fiscal year 2022. To arrive at this single number, Amazon's accounting department processed billions of individual transactions — every book sold, every AWS server hour billed, every Prime subscription renewed, every warehouse worker's paycheck, every delivery van's fuel cost. Their 2022 annual report (10-K filing) runs over 200 pages and was audited by Ernst & Young, one of the Big Four accounting firms. Without a rigorous accounting system, it would be impossible for Amazon's 1.5 million employees, millions of shareholders, and regulators across 20+ countries to understand whether the company is profitable, solvent, and operating within the law.</p>
+                        </div>
+                        <div class="info-box history">
+                            <h4>📜 Historical Context</h4>
+                            <p>The roots of accounting stretch back to ancient Mesopotamia (circa 3000 BCE), where clay tablets recorded agricultural inventories and trade transactions. However, modern accounting was born in <strong>1494</strong> when Italian mathematician <strong>Luca Pacioli</strong> published <em>Summa de Arithmetica, Geometria, Proportioni et Proportionalita</em>. In this treatise, Pacioli described the <strong>double-entry bookkeeping system</strong> that Venetian merchants had been using for decades — every transaction recorded as both a debit and a credit, ensuring that books always balanced. Though Pacioli didn't invent double-entry bookkeeping, he was the first to codify and publish it systematically. This system spread across Europe and became the foundation for all modern accounting. Pacioli is therefore known as the "Father of Accounting."</p>
+                        </div>
+                        <div class="info-box mistakes">
+                            <h4>⚠️ Common Mistakes</h4>
+                            <ul>
+                                <li><strong>Confusing accounting with bookkeeping:</strong> Bookkeeping is the mechanical recording of transactions; accounting encompasses the entire process of analysis, interpretation, and reporting. Bookkeeping is a subset of accounting.</li>
+                                <li><strong>Thinking accounting is only about taxes:</strong> While tax compliance is one purpose, accounting also serves management decision-making, investor communication, regulatory compliance, and performance evaluation.</li>
+                                <li><strong>Assuming accounting is purely mathematical:</strong> Accounting involves significant professional judgment — estimating useful lives of assets, determining provisions for bad debts, choosing between accounting methods. It is as much art as science.</li>
+                            </ul>
+                        </div>
+                        <div class="info-box takeaway">
+                            <h4>💡 Key Takeaway</h4>
+                            <p>Accounting exists because economic decisions require reliable financial information. It is the universal language of business — a structured system for identifying, measuring, and communicating an organization's financial reality to those who need to make decisions about it.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ── A2: Purpose of Accounting in Firms ── -->
+                <div class="topic-card">
+                    <h3 class="topic-title">A2: Purpose of Accounting in Firms</h3>
+                    <div class="topic-body">
+                        <div class="info-box eli5">
+                            <h4>🎯 Simple Explanation</h4>
+                            <p>Think of accounting as having three jobs inside a company: (1) <strong>Scorekeeping</strong> — like keeping score in a cricket match, accounting tracks what happened (how much revenue came in, how much was spent); (2) <strong>Attention-Directing</strong> — like a coach pointing out which batsman is underperforming, accounting highlights areas that need management's focus (why did marketing costs spike 30%?); and (3) <strong>Problem-Solving</strong> — like a strategist deciding the batting order, accounting provides data for decisions (should we launch this new product line given the projected costs?).</p>
+                        </div>
+                        <div class="info-box university">
+                            <h4>🎓 University-Level</h4>
+                            <p>The purpose of accounting in firms can be analyzed through <strong>three fundamental functions</strong> identified by Herbert A. Simon's framework:</p>
+                            <p><strong>1. Scorekeeping (Stewardship Function):</strong> This is the traditional custodial role — faithfully recording and reporting what has occurred. Financial statements serve as the "scorecard" of business performance. The income statement tells stakeholders whether the firm earned a profit, the balance sheet reveals what the firm owns and owes, and the cash flow statement shows the actual movement of cash. This function emphasizes accuracy, completeness, and compliance with standards like GAAP or IFRS.</p>
+                            <p><strong>2. Attention-Directing (Control Function):</strong> Beyond mere recording, accounting systems generate variance reports, budget comparisons, and exception reports that direct management's attention to areas requiring intervention. If actual production costs exceed budgeted costs by 15%, the cost accounting system flags this deviation. Management by exception — focusing only on significant variances — is made possible by this function. Internal audit, performance dashboards, and KPI tracking all fall under this umbrella.</p>
+                            <p><strong>3. Problem-Solving (Decision Support Function):</strong> The most sophisticated function involves using accounting data for forward-looking decisions. Capital budgeting analysis (should we build a new factory?), make-or-buy decisions, pricing strategies, product mix optimization, and merger & acquisition valuations all require accounting data as inputs. This function relies heavily on managerial and cost accounting techniques like CVP analysis, relevant costing, and activity-based costing.</p>
+                        </div>
+                        <div class="info-box example">
+                            <h4>🏢 Real Company: Reliance Industries</h4>
+                            <p>When Mukesh Ambani decided to invest over <strong>₹1.5 lakh crore (approximately $20 billion)</strong> to build Jio from scratch in 2010–2016, this was one of the largest private investments in Indian history. The decision was not made on gut feeling alone. Reliance's accounting and finance teams performed extensive capital budgeting analysis — projecting subscriber acquisition costs, ARPU (Average Revenue Per User), network infrastructure depreciation over 20+ years, spectrum amortization schedules, and break-even timelines. The <strong>scorekeeping function</strong> tracked actual spending against budgets as towers were built. The <strong>attention-directing function</strong> flagged when certain regions were over-budget on infrastructure. The <strong>problem-solving function</strong> modeled different pricing scenarios — ultimately leading to the revolutionary decision to offer free voice calls and ultra-cheap data, disrupting the entire telecom industry. By FY2023, Jio had 450+ million subscribers and contributed over ₹1 lakh crore in revenue to Reliance's consolidated financials.</p>
+                        </div>
+                        <div class="info-box mistakes">
+                            <h4>⚠️ Common Mistakes</h4>
+                            <ul>
+                                <li><strong>Treating accounting as only backward-looking:</strong> While scorekeeping records the past, attention-directing and problem-solving functions are forward-oriented.</li>
+                                <li><strong>Ignoring the attention-directing function:</strong> Many students focus on recording transactions but forget that one of accounting's most valuable roles is highlighting anomalies and trends that require management action.</li>
+                                <li><strong>Assuming all three functions use the same data:</strong> Scorekeeping uses historical cost data for external reports; problem-solving often uses projected, incremental, or opportunity cost data for internal decisions.</li>
+                            </ul>
+                        </div>
+                        <div class="info-box takeaway">
+                            <h4>💡 Key Takeaway</h4>
+                            <p>Accounting serves three purposes in firms: scorekeeping (recording what happened), attention-directing (highlighting what needs focus), and problem-solving (supporting what should happen next). All three are essential for effective management.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ── A3: Users of Accounting Information ── -->
+                <div class="topic-card">
+                    <h3 class="topic-title">A3: Users of Accounting Information</h3>
+                    <div class="topic-body">
+                        <div class="info-box eli5">
+                            <h4>🎯 Simple Explanation</h4>
+                            <p>Imagine a school report card. The student uses it to know their grades, parents use it to track progress, teachers use it for improvement areas, and the principal uses it for school-wide trends. Similarly, a company's financial "report card" (its financial statements) is used by many different people for different reasons — the CEO wants to know profitability, investors want to know if the stock is worth buying, banks want to know if the company can repay loans, and the tax department wants to know how much tax is owed.</p>
+                        </div>
+                        <div class="info-box university">
+                            <h4>🎓 University-Level</h4>
+                            <p>Users of accounting information are broadly classified into <strong>internal</strong> and <strong>external</strong> users, each with distinct information needs:</p>
+                            <p><strong>Internal Users:</strong></p>
+                            <ul>
+                                <li><strong>Management (Board of Directors, C-Suite, Managers):</strong> Need detailed, timely information for planning, controlling, and decision-making. They use budgets, cost reports, variance analysis, and performance dashboards. Their access is unrestricted — they can request any level of detail.</li>
+                                <li><strong>Employees and Labor Unions:</strong> Interested in profitability and stability to assess job security, negotiate wages, and evaluate profit-sharing arrangements. They use summarized financial data and HR-related cost information.</li>
+                            </ul>
+                            <p><strong>External Users:</strong></p>
+                            <ul>
+                                <li><strong>Investors and Shareholders:</strong> Need information to evaluate risk and return — is the company profitable? Is the stock fairly valued? They rely on published financial statements, earnings reports, and analyst presentations.</li>
+                                <li><strong>Creditors and Lenders (Banks):</strong> Assess creditworthiness — can the company repay its debts? They analyze liquidity ratios, debt-to-equity ratios, and cash flow coverage. A bank won't approve a ₹500 crore loan without reviewing audited financial statements.</li>
+                                <li><strong>Government and Regulators (SEBI, SEC, Tax Authorities):</strong> Ensure compliance with tax laws, securities regulations, and corporate governance norms. The Income Tax Department uses financial data to verify tax returns; SEBI uses it to protect investors.</li>
+                                <li><strong>Financial Analysts and Rating Agencies:</strong> Process financial data to issue buy/sell recommendations and credit ratings (like CRISIL AAA or Moody's Aaa) that influence billions in capital allocation.</li>
+                                <li><strong>Customers and Suppliers:</strong> Major customers want assurance that a supplier will remain in business; suppliers evaluate a company's ability to pay for goods purchased on credit.</li>
+                            </ul>
+                        </div>
+                        <div class="info-box example">
+                            <h4>🏢 Real Company: Apple Inc.</h4>
+                            <p>When Apple reports quarterly earnings, the information ripple effect is enormous. In Q1 FY2023, Apple reported <strong>$117.2 billion in revenue</strong>. Here's how different users responded: <strong>Investors</strong> — Apple's stock price moved 3% after-hours based on whether results beat analyst expectations. <strong>Analysts</strong> — firms like Goldman Sachs, Morgan Stanley, and JPMorgan issued updated price targets within hours. <strong>Competitors</strong> — Samsung and Google analyzed Apple's segment-wise performance (iPhone, Mac, Services) to adjust their own strategies. <strong>Suppliers</strong> — Foxconn, TSMC, and Corning used Apple's guidance to plan their own production capacities. <strong>Government</strong> — the IRS and European tax authorities used these figures to assess Apple's tax obligations across jurisdictions. <strong>Employees</strong> — Apple's 164,000 employees watched the results to gauge the likelihood of bonuses and stock option valuations. One set of financial statements serving dozens of distinct user groups, each extracting different insights.</p>
+                        </div>
+                        <div class="info-box takeaway">
+                            <h4>💡 Key Takeaway</h4>
+                            <p>Accounting information serves a wide ecosystem of internal users (management, employees) and external users (investors, creditors, government, analysts). The challenge for financial reporting is producing information that is relevant and reliable for all these diverse needs simultaneously.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ── A4: Financial vs Managerial vs Cost Accounting ── -->
+                <div class="topic-card">
+                    <h3 class="topic-title">A4: Financial vs Managerial vs Cost Accounting</h3>
+                    <div class="topic-body">
+                        <div class="info-box eli5">
+                            <h4>🎯 Simple Explanation</h4>
+                            <p><strong>Financial accounting</strong> is like the official match scorecard that's published for everyone — it follows strict rules and shows the final score. <strong>Managerial accounting</strong> is like the team's private strategy notes — flexible, detailed, forward-looking, only for the coach and players. <strong>Cost accounting</strong> is like tracking exactly how much each player costs (salary, training, equipment) to decide the best value lineup. All three use accounting data but serve different purposes.</p>
+                        </div>
+                        <div class="info-box university">
+                            <h4>🎓 University-Level</h4>
+                            <table class="styled-table">
+                                <thead>
+                                    <tr>
+                                        <th>Dimension</th>
+                                        <th>Financial Accounting</th>
+                                        <th>Managerial Accounting</th>
+                                        <th>Cost Accounting</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>Purpose</strong></td>
+                                        <td>External reporting to stakeholders</td>
+                                        <td>Internal decision-making</td>
+                                        <td>Determining product/service costs</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Audience</strong></td>
+                                        <td>Investors, creditors, regulators</td>
+                                        <td>Managers, executives</td>
+                                        <td>Production managers, cost controllers</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Rules</strong></td>
+                                        <td>Must follow GAAP/IFRS</td>
+                                        <td>No mandatory standards</td>
+                                        <td>CAS (Cost Accounting Standards) in some jurisdictions</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Timeframe</strong></td>
+                                        <td>Historical (past-focused)</td>
+                                        <td>Future-oriented (budgets, forecasts)</td>
+                                        <td>Both historical and projected</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Reporting Frequency</strong></td>
+                                        <td>Quarterly and annually</td>
+                                        <td>As needed (daily, weekly, monthly)</td>
+                                        <td>Continuous / per production cycle</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Level of Detail</strong></td>
+                                        <td>Aggregated (company-wide)</td>
+                                        <td>Detailed (by segment, product, department)</td>
+                                        <td>Granular (per unit, per process)</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Audit Requirement</strong></td>
+                                        <td>Mandatory external audit</td>
+                                        <td>No external audit required</td>
+                                        <td>Cost audit required in some cases</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Example Output</strong></td>
+                                        <td>Income Statement, Balance Sheet</td>
+                                        <td>Budgets, Variance Reports, KPIs</td>
+                                        <td>Cost Sheets, Break-even Analysis</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            <p><strong>Financial Accounting</strong> produces the three core financial statements (Income Statement, Balance Sheet, Cash Flow Statement) that are publicly filed. It is governed by GAAP (in the US/India) or IFRS (in 140+ countries) and must be audited by an independent CPA/CA firm. Its primary characteristic is <strong>objectivity and verifiability</strong>.</p>
+                            <p><strong>Managerial Accounting</strong> is entirely internal and unregulated. A manager might request a report comparing the profitability of Product A vs Product B, or a sensitivity analysis on how a 10% increase in raw material costs affects margins. There is no standardized format — reports are designed to answer specific management questions. Techniques include budgeting, standard costing, CVP analysis, balanced scorecard, and transfer pricing.</p>
+                            <p><strong>Cost Accounting</strong> bridges financial and managerial accounting. It determines the cost of producing a good or service by tracking direct materials, direct labor, and overhead. Methods include job costing (for custom products), process costing (for mass production), and activity-based costing (for overhead allocation). In India, cost audits are mandatory for certain industries under the Companies Act, 2013.</p>
+                        </div>
+                        <div class="info-box takeaway">
+                            <h4>💡 Key Takeaway</h4>
+                            <p>Financial accounting is for outsiders and follows strict rules; managerial accounting is for insiders and is flexible; cost accounting specifically tracks the cost of production. All three are essential branches that work together to give a complete picture of business performance.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ── A5: The Accounting Cycle ── -->
+                <div class="topic-card">
+                    <h3 class="topic-title">A5: The Accounting Cycle</h3>
+                    <div class="topic-body">
+                        <div class="info-box eli5">
+                            <h4>🎯 Simple Explanation</h4>
+                            <p>The accounting cycle is like doing laundry in 8 steps: (1) Sort clothes (identify transactions), (2) Put in washer (record in journal), (3) Move to dryer (post to ledger), (4) Check nothing's missing (trial balance), (5) Iron special items (adjustments), (6) Re-check everything (adjusted trial balance), (7) Fold and organize (prepare financial statements), (8) Put away and start fresh (close temporary accounts). Every business repeats this cycle every accounting period (usually monthly, quarterly, or annually).</p>
+                        </div>
+                        <div class="info-box university">
+                            <h4>🎓 University-Level</h4>
+                            <p>The accounting cycle consists of <strong>8 sequential steps</strong> performed each accounting period:</p>
+                            <p><strong>Step 1: Identify Transactions</strong> — Analyze business events to determine if they are accountable transactions (events that can be measured in monetary terms and affect the financial position). A customer placing an order is NOT yet a transaction; the delivery and invoicing IS.</p>
+                            <p><strong>Step 2: Record in Journal (Journalizing)</strong> — Record each transaction chronologically in the General Journal using the double-entry system. Each journal entry includes the date, accounts affected, amounts (debit and credit), and a narration.</p>
+                            <p><strong>Step 3: Post to Ledger</strong> — Transfer journal entries to individual T-accounts in the General Ledger. The ledger organizes transactions by account (Cash account, Sales account, Rent Expense account, etc.), making it easy to see the running balance of each account.</p>
+                            <p><strong>Step 4: Prepare Unadjusted Trial Balance</strong> — List all ledger accounts and their balances to verify that total debits equal total credits. This is a mathematical check — it catches errors like one-sided entries or posting mistakes, but it does NOT catch errors like posting to the wrong account or omitting a transaction entirely.</p>
+                            <p><strong>Step 5: Adjusting Entries</strong> — Record accruals, deferrals, estimates, and corrections that haven't been captured by regular journal entries. Examples include accruing interest payable, recognizing depreciation, adjusting prepaid expenses, and recording unearned revenue earned during the period.</p>
+                            <p><strong>Step 6: Adjusted Trial Balance</strong> — Prepare a new trial balance incorporating all adjusting entries. This serves as the direct source for preparing financial statements.</p>
+                            <p><strong>Step 7: Prepare Financial Statements</strong> — Using the adjusted trial balance, prepare: (a) Income Statement (revenue and expenses → net income), (b) Statement of Retained Earnings (beginning balance + net income − dividends = ending balance), (c) Balance Sheet (assets = liabilities + equity), and (d) Cash Flow Statement.</p>
+                            <p><strong>Step 8: Closing Entries</strong> — Close all temporary accounts (revenues, expenses, dividends) to Retained Earnings, resetting them to zero for the next period. Permanent accounts (assets, liabilities, equity) carry forward their balances.</p>
+                        </div>
+                        <div class="info-box example">
+                            <h4>🏢 Real Company: Amazon Order Example</h4>
+                            <p>Let's trace a single Amazon transaction through the cycle. A customer orders a book for $25 on December 28:</p>
+                            <p><strong>Step 1:</strong> Amazon identifies this as a sales transaction when the book ships on December 29.</p>
+                            <p><strong>Step 2:</strong> Journal entry recorded — Debit: Accounts Receivable $25, Credit: Sales Revenue $25. Also, Debit: Cost of Goods Sold $12, Credit: Inventory $12.</p>
+                            <p><strong>Step 3:</strong> Posted to the Sales Revenue ledger, Accounts Receivable ledger, COGS ledger, and Inventory ledger.</p>
+                            <p><strong>Step 4:</strong> This transaction is included when the unadjusted trial balance is prepared on December 31.</p>
+                            <p><strong>Step 5:</strong> If the customer hasn't paid yet, no adjustment is needed (A/R is already recorded). But Amazon might need to estimate a return allowance (say 5% of sales) as an adjusting entry.</p>
+                            <p><strong>Steps 6-8:</strong> The adjusted trial balance reflects the sale, financial statements include this $25 in Q4 revenue, and at year-end, Sales Revenue is closed to Retained Earnings.</p>
+                            <p>Now multiply this by <strong>billions of transactions per year</strong> across 20+ countries — that's why Amazon employs thousands of accountants and uses sophisticated ERP systems (like SAP and Oracle) to automate the cycle.</p>
+                        </div>
+                        <div class="info-box mistakes">
+                            <h4>⚠️ Common Mistakes</h4>
+                            <ul>
+                                <li><strong>Skipping adjusting entries:</strong> Students often forget that many transactions span multiple periods and require adjustment (e.g., prepaid insurance, accrued salaries).</li>
+                                <li><strong>Confusing the trial balance with financial statements:</strong> A trial balance is an internal worksheet — it is NOT a financial statement and is never published externally.</li>
+                                <li><strong>Forgetting to close temporary accounts:</strong> If revenue and expense accounts aren't closed, they'll carry over incorrect balances into the next period, corrupting future financial statements.</li>
+                            </ul>
+                        </div>
+                        <div class="info-box takeaway">
+                            <h4>💡 Key Takeaway</h4>
+                            <p>The 8-step accounting cycle (Identify → Record → Post → Trial Balance → Adjust → Adjusted TB → Statements → Close) is the systematic process that transforms raw economic events into polished financial statements. It repeats every accounting period without fail.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════════════════════════ -->
+        <!-- MODULE B — ACCOUNTING PRINCIPLES                              -->
+        <!-- ═══════════════════════════════════════════════════════════════ -->
+        <section class="module-section" id="module-b">
+            <div class="module-header" onclick="toggleModule('module-b-content')">
+                <h2><span class="module-icon">⚖️</span> Module B — Accounting Principles</h2>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="module-content" id="module-b-content">
+
+                <!-- ── B1: Double Entry System ── -->
+                <div class="topic-card">
+                    <h3 class="topic-title">B1: The Double Entry System</h3>
+                    <div class="topic-body">
+                        <div class="info-box eli5">
+                            <h4>🎯 Simple Explanation</h4>
+                            <p>Every financial transaction is like a see-saw — it always has two sides that must balance. If you receive cash (one side goes up), something else must happen: either you earned revenue (the other side goes up), or you borrowed money (a liability goes up), or an asset was sold. You can never have a one-sided transaction. The left side is called <strong>Debit</strong> and the right side is called <strong>Credit</strong> — but these are just labels meaning "left" and "right," not "good" and "bad."</p>
+                        </div>
+                        <div class="info-box university">
+                            <h4>🎓 University-Level</h4>
+                            <p>The double-entry system is the cornerstone of modern accounting, based on the principle that <strong>every transaction affects at least two accounts</strong>, and total debits must always equal total credits. This self-balancing mechanism provides an automatic error-detection system — if debits don't equal credits, an error has occurred.</p>
+                            <p><strong>Rules for Debits and Credits by Account Type:</strong></p>
+                            <table class="styled-table">
+                                <thead>
+                                    <tr>
+                                        <th>Account Type</th>
+                                        <th>Debit (Dr) Increases</th>
+                                        <th>Credit (Cr) Increases</th>
+                                        <th>Normal Balance</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>Assets</td><td>✓ (Debit to increase)</td><td>Credit to decrease</td><td>Debit</td></tr>
+                                    <tr><td>Liabilities</td><td>Debit to decrease</td><td>✓ (Credit to increase)</td><td>Credit</td></tr>
+                                    <tr><td>Equity</td><td>Debit to decrease</td><td>✓ (Credit to increase)</td><td>Credit</td></tr>
+                                    <tr><td>Revenue</td><td>Debit to decrease</td><td>✓ (Credit to increase)</td><td>Credit</td></tr>
+                                    <tr><td>Expenses</td><td>✓ (Debit to increase)</td><td>Credit to decrease</td><td>Debit</td></tr>
+                                    <tr><td>Dividends/Drawings</td><td>✓ (Debit to increase)</td><td>Credit to decrease</td><td>Debit</td></tr>
+                                </tbody>
+                            </table>
+                            <p><strong>Journal Entry Examples:</strong></p>
+                            <p><em>Example 1: Company purchases equipment for ₹5,00,000 cash</em></p>
+                            <table class="styled-table">
+                                <thead><tr><th>Account</th><th>Debit (₹)</th><th>Credit (₹)</th></tr></thead>
+                                <tbody>
+                                    <tr><td>Equipment (Asset ↑)</td><td>5,00,000</td><td></td></tr>
+                                    <tr><td>Cash (Asset ↓)</td><td></td><td>5,00,000</td></tr>
+                                </tbody>
+                            </table>
+                            <p><em>Example 2: Company provides services worth ₹2,00,000 on credit</em></p>
+                            <table class="styled-table">
+                                <thead><tr><th>Account</th><th>Debit (₹)</th><th>Credit (₹)</th></tr></thead>
+                                <tbody>
+                                    <tr><td>Accounts Receivable (Asset ↑)</td><td>2,00,000</td><td></td></tr>
+                                    <tr><td>Service Revenue (Revenue ↑)</td><td></td><td>2,00,000</td></tr>
+                                </tbody>
+                            </table>
+                            <p><em>Example 3: Company borrows ₹10,00,000 from bank</em></p>
+                            <table class="styled-table">
+                                <thead><tr><th>Account</th><th>Debit (₹)</th><th>Credit (₹)</th></tr></thead>
+                                <tbody>
+                                    <tr><td>Cash (Asset ↑)</td><td>10,00,000</td><td></td></tr>
+                                    <tr><td>Bank Loan (Liability ↑)</td><td></td><td>10,00,000</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="info-box formula">
+                            <h4>📐 The Golden Rules of Accounting</h4>
+                            <p><strong>Personal Accounts:</strong> Debit the Receiver, Credit the Giver</p>
+                            <p><strong>Real Accounts:</strong> Debit what Comes In, Credit what Goes Out</p>
+                            <p><strong>Nominal Accounts:</strong> Debit all Expenses & Losses, Credit all Incomes & Gains</p>
+                        </div>
+                        <div class="info-box takeaway">
+                            <h4>💡 Key Takeaway</h4>
+                            <p>The double-entry system ensures every transaction has equal debits and credits, maintaining the balance of the accounting equation. Master the debit/credit rules for each account type and you can record any transaction correctly.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ── B2: Assets, Liabilities, Equity ── -->
+                <div class="topic-card">
+                    <h3 class="topic-title">B2: Assets, Liabilities, and Equity — The Accounting Equation</h3>
+                    <div class="topic-body">
+                        <div class="info-box eli5">
+                            <h4>🎯 Simple Explanation</h4>
+                            <p>Imagine you buy a house worth ₹50 lakhs. You pay ₹10 lakhs from your savings (your equity) and borrow ₹40 lakhs from the bank (liability). The house (asset) = bank loan (liability) + your money (equity). This is the accounting equation, and it ALWAYS balances: what you own = what you owe + what's truly yours.</p>
+                        </div>
+                        <div class="info-box formula">
+                            <h4>📐 The Accounting Equation</h4>
+                            <p>$$\text{Assets} = \text{Liabilities} + \text{Owners' Equity}$$</p>
+                            <p>This can also be rearranged: $$\text{Owners' Equity} = \text{Assets} - \text{Liabilities}$$</p>
+                            <p>The expanded equation includes revenue and expenses: $$\text{Assets} = \text{Liabilities} + \text{Capital} + \text{Revenue} - \text{Expenses} - \text{Drawings}$$</p>
+                        </div>
+                        <div class="info-box university">
+                            <h4>🎓 University-Level</h4>
+                            <p><strong>Assets</strong> are economic resources controlled by the entity as a result of past events, from which future economic benefits are expected to flow. They are classified as:</p>
+                            <ul>
+                                <li><strong>Current Assets</strong> (convertible to cash within 12 months): Cash, Accounts Receivable, Inventory, Prepaid Expenses, Short-term Investments</li>
+                                <li><strong>Non-Current/Fixed Assets</strong>: Property, Plant & Equipment (PP&E), Intangible Assets (patents, trademarks, goodwill), Long-term Investments</li>
+                            </ul>
+                            <p><strong>Liabilities</strong> are present obligations arising from past events, the settlement of which is expected to result in an outflow of resources:</p>
+                            <ul>
+                                <li><strong>Current Liabilities</strong> (due within 12 months): Accounts Payable, Short-term Loans, Accrued Expenses, Current Portion of Long-term Debt</li>
+                                <li><strong>Non-Current Liabilities</strong>: Long-term Loans, Bonds Payable, Deferred Tax Liabilities, Pension Obligations</li>
+                            </ul>
+                            <p><strong>Owners' Equity</strong> is the residual interest in the assets after deducting all liabilities. Components include:</p>
+                            <ul>
+                                <li><strong>Share Capital</strong> (par value of issued shares)</li>
+                                <li><strong>Additional Paid-in Capital</strong> (amount received above par value)</li>
+                                <li><strong>Retained Earnings</strong> (accumulated net income minus dividends)</li>
+                                <li><strong>Treasury Stock</strong> (shares repurchased by the company — a contra-equity account)</li>
+                            </ul>
+                        </div>
+                        <div class="info-box example">
+                            <h4>🏢 Real Company: Apple Inc. (FY2022 Balance Sheet)</h4>
+                            <p>Apple's balance sheet as of September 2022 demonstrates the accounting equation perfectly:</p>
+                            <table class="styled-table">
+                                <thead><tr><th>Category</th><th>Amount ($ Billions)</th></tr></thead>
+                                <tbody>
+                                    <tr><td><strong>Total Assets</strong></td><td><strong>$352.8</strong></td></tr>
+                                    <tr><td>— Current Assets</td><td>$135.4</td></tr>
+                                    <tr><td>— Non-Current Assets</td><td>$217.4</td></tr>
+                                    <tr><td><strong>Total Liabilities</strong></td><td><strong>$302.1</strong></td></tr>
+                                    <tr><td>— Current Liabilities</td><td>$153.9</td></tr>
+                                    <tr><td>— Non-Current Liabilities</td><td>$148.2</td></tr>
+                                    <tr><td><strong>Total Shareholders' Equity</strong></td><td><strong>$50.7</strong></td></tr>
+                                </tbody>
+                            </table>
+                            <p>Verification: $352.8B = $302.1B + $50.7B ✓. Notice Apple's equity is relatively small compared to assets — this is because Apple has aggressively repurchased shares (over $550B in buybacks since 2012), reducing equity significantly.</p>
+                        </div>
+                        <div class="info-box takeaway">
+                            <h4>💡 Key Takeaway</h4>
+                            <p>The accounting equation $$A = L + E$$ is the bedrock of all accounting. Every single transaction must maintain this balance. Understanding assets, liabilities, and equity is fundamental to reading any financial statement.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ── B3: Revenue & Expenses ── -->
+                <div class="topic-card">
+                    <h3 class="topic-title">B3: Revenue and Expenses</h3>
+                    <div class="topic-body">
+                        <div class="info-box eli5">
+                            <h4>🎯 Simple Explanation</h4>
+                            <p><strong>Revenue</strong> is money earned from your main business activity — for a pizza shop, it's selling pizzas. <strong>Expenses</strong> are the costs incurred to earn that revenue — flour, cheese, rent, salaries. The difference is <strong>profit</strong> (or loss if expenses exceed revenue). The key question is: <em>when</em> do you count them? Not when cash changes hands, but when the work is done (revenue) or the cost is used up (expense).</p>
+                        </div>
+                        <div class="info-box university">
+                            <h4>🎓 University-Level</h4>
+                            <p><strong>Revenue Recognition:</strong> Under accrual accounting (required by GAAP/IFRS), revenue is recognized when it is <em>earned</em>, not when cash is received. The criteria generally require: (1) a contract exists, (2) performance obligations are identified, (3) the transaction price is determined, (4) price is allocated to obligations, and (5) revenue is recognized as obligations are satisfied. Under ASC 606 (GAAP) and IFRS 15, this five-step model is the global standard.</p>
+                            <p><strong>Expense Recognition:</strong> Expenses are recognized in the period in which they help generate revenue (the matching principle). For example, if you sell goods in December, the cost of those goods (COGS) must be recognized in December — even if you paid for the inventory in October. Similarly, an annual insurance premium of ₹12,000 paid in January is recognized as ₹1,000 expense each month, not ₹12,000 in January.</p>
+                            <p><strong>Types of Revenue:</strong> Operating Revenue (core business — sales, service fees), Non-Operating Revenue (interest income, dividend income, gains on asset sales).</p>
+                            <p><strong>Types of Expenses:</strong> Cost of Goods Sold (COGS), Operating Expenses (SG&A — selling, general, and administrative), Depreciation & Amortization, Interest Expense, Tax Expense.</p>
+                        </div>
+                        <div class="info-box example">
+                            <h4>🏢 Real Company: Amazon's Q4 Revenue Spike</h4>
+                            <p>Amazon consistently generates its highest revenue in Q4 (October-December) due to the holiday shopping season and events like Black Friday and Cyber Monday. In FY2022, Amazon's quarterly revenue breakdown was approximately: Q1: $116.4B, Q2: $121.2B, Q3: $127.1B, <strong>Q4: $149.2B</strong>. Q4 revenue was ~28% higher than Q1. This seasonal pattern creates challenges: (1) Revenue recognition must align with delivery dates, not order dates — if a customer orders on December 30 but the item ships January 2, the revenue belongs to January (Q1 of next year). (2) Expenses must be matched — the warehousing costs, temporary seasonal worker wages, and shipping costs for Q4 sales must all be recognized in Q4. (3) Gift cards sold during holidays create <em>deferred revenue</em> (a liability) until the customer redeems them.</p>
+                        </div>
+                        <div class="info-box takeaway">
+                            <h4>💡 Key Takeaway</h4>
+                            <p>Revenue is recognized when earned (not when cash arrives) and expenses when incurred (not when cash leaves). This accrual basis, governed by the matching principle, ensures financial statements reflect economic reality rather than just cash movements.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ── B4: Accrual vs Cash Accounting ── -->
+                <div class="topic-card">
+                    <h3 class="topic-title">B4: Accrual vs Cash Basis Accounting</h3>
+                    <div class="topic-body">
+                        <div class="info-box eli5">
+                            <h4>🎯 Simple Explanation</h4>
+                            <p><strong>Cash basis:</strong> You count income when money arrives in your hand and expenses when money leaves. Simple, but misleading. <strong>Accrual basis:</strong> You count income when you've earned it (delivered the goods/services) and expenses when you've used them up, regardless of when cash moves. GAAP requires accrual basis because it gives a more accurate picture. Think of it this way — if you paint someone's house in December but they pay you in January, did you really earn zero in December? Of course not. Accrual accounting says you earned it in December.</p>
+                        </div>
+                        <div class="info-box university">
+                            <h4>🎓 University-Level</h4>
+                            <table class="styled-table">
+                                <thead><tr><th>Feature</th><th>Cash Basis</th><th>Accrual Basis</th></tr></thead>
+                                <tbody>
+                                    <tr><td><strong>Revenue Recognition</strong></td><td>When cash is received</td><td>When revenue is earned</td></tr>
+                                    <tr><td><strong>Expense Recognition</strong></td><td>When cash is paid</td><td>When expense is incurred</td></tr>
+                                    <tr><td><strong>GAAP Compliance</strong></td><td>Not compliant for public companies</td><td>Required by GAAP and IFRS</td></tr>
+                                    <tr><td><strong>Accuracy</strong></td><td>Can distort true economic performance</td><td>Better reflects economic reality</td></tr>
+                                    <tr><td><strong>Complexity</strong></td><td>Simple to maintain</td><td>Requires adjusting entries</td></tr>
+                                    <tr><td><strong>Used By</strong></td><td>Very small businesses, personal finance</td><td>All public companies, most private firms</td></tr>
+                                </tbody>
+                            </table>
+                            <p><strong>Why GAAP requires accrual:</strong> Consider a construction company that starts a 3-year building project. Under cash basis, it might show huge losses in Years 1 and 2 (spending on materials and labor) and a massive profit in Year 3 (when the client pays the final bill). This completely misrepresents the economic reality — the company was earning revenue throughout by completing construction milestones. Accrual accounting (using percentage-of-completion method) recognizes revenue proportionally as work progresses, giving investors an accurate view of performance each year.</p>
+                            <p><strong>Classic Example — December Delivery, January Payment:</strong> A consulting firm completes a ₹10 lakh project on December 20 and sends an invoice. The client pays on January 15.</p>
+                            <ul>
+                                <li><strong>Cash Basis:</strong> December revenue = ₹0, January revenue = ₹10 lakhs. December looks unprofitable, January looks great — both are misleading.</li>
+                                <li><strong>Accrual Basis:</strong> December revenue = ₹10 lakhs (earned when service delivered), with Accounts Receivable created. January records the cash receipt, reducing A/R. December's income statement accurately reflects the work done.</li>
+                            </ul>
+                        </div>
+                        <div class="info-box takeaway">
+                            <h4>💡 Key Takeaway</h4>
+                            <p>Accrual accounting records economic events when they occur, not when cash changes hands. GAAP mandates it because it prevents manipulation and ensures financial statements reflect true business performance. Cash basis is simpler but misleading for anything beyond the smallest operations.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ── B5: Matching & Conservatism ── -->
+                <div class="topic-card">
+                    <h3 class="topic-title">B5: Matching Principle and Conservatism</h3>
+                    <div class="topic-body">
+                        <div class="info-box eli5">
+                            <h4>🎯 Simple Explanation</h4>
+                            <p><strong>Matching:</strong> If you sell lemonade in July, count the cost of lemons in July too — not when you bought them in June. Match the expense to the period when it helped earn revenue. <strong>Conservatism:</strong> When in doubt, choose the option that makes your company look slightly worse, not better. Anticipate losses but don't anticipate profits. It's better to be cautiously pessimistic than dangerously optimistic.</p>
+                        </div>
+                        <div class="info-box university">
+                            <h4>🎓 University-Level</h4>
+                            <p><strong>The Matching Principle</strong> requires that expenses be recognized in the same period as the revenues they help generate. This is the fundamental mechanism that ensures the income statement reflects true profitability for a given period. There are three approaches to matching:</p>
+                            <ul>
+                                <li><strong>Cause and Effect:</strong> Direct costs matched to specific revenue (COGS matched to Sales, sales commissions matched to the sales they generated).</li>
+                                <li><strong>Systematic Allocation:</strong> When a direct cause-effect link doesn't exist, costs are allocated systematically over their useful periods. Depreciation is the classic example — a machine purchased for ₹10 lakhs with a 10-year life is expensed at ₹1 lakh per year, not ₹10 lakhs in the year of purchase.</li>
+                                <li><strong>Immediate Recognition:</strong> When no future benefit can be identified, expenses are recognized immediately (e.g., CEO's salary, office supplies, advertising in many cases).</li>
+                            </ul>
+                            <p><strong>Depreciation as a Matching Example:</strong> A delivery truck costing ₹15,00,000 with a useful life of 5 years and salvage value of ₹1,50,000 generates revenue over all 5 years. Under straight-line depreciation:</p>
+                            <p>$$\text{Annual Depreciation} = \frac{\text{Cost} - \text{Salvage Value}}{\text{Useful Life}} = \frac{15,00,000 - 1,50,000}{5} = ₹2,70,000 \text{ per year}$$</p>
+                            <p><strong>The Conservatism (Prudence) Principle</strong> states that when two equally acceptable alternatives exist, the accountant should choose the one that results in lower assets, higher liabilities, or lower income. Key applications:</p>
+                            <ul>
+                                <li><strong>Inventory valued at lower of cost or net realizable value (NRV):</strong> If inventory cost ₹100 but market value dropped to ₹80, write it down to ₹80 and recognize a ₹20 loss immediately. But if market value rises to ₹120, do NOT write it up.</li>
+                                <li><strong>Contingent liabilities are recorded if probable;</strong> contingent assets are NOT recorded until realized.</li>
+                                <li><strong>Bad debt provisions:</strong> If there's reasonable doubt about collecting a receivable, provide for it now rather than waiting until it becomes uncollectible.</li>
+                            </ul>
+                        </div>
+                        <div class="info-box takeaway">
+                            <h4>💡 Key Takeaway</h4>
+                            <p>Matching ensures expenses follow revenues, giving an accurate picture of profitability. Conservatism ensures we never overstate assets or income. Together, these principles protect financial statement users from being misled by overly optimistic reporting.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════════════════════════ -->
+        <!-- MODULE C — GAAP                                                -->
+        <!-- ═══════════════════════════════════════════════════════════════ -->
+        <section class="module-section" id="module-c">
+            <div class="module-header" onclick="toggleModule('module-c-content')">
+                <h2><span class="module-icon">📜</span> Module C — Generally Accepted Accounting Principles (GAAP)</h2>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="module-content" id="module-c-content">
+
+                <!-- ── C1: What is GAAP ── -->
+                <div class="topic-card">
+                    <h3 class="topic-title">C1: What is GAAP?</h3>
+                    <div class="topic-body">
+                        <div class="info-box eli5">
+                            <h4>🎯 Simple Explanation</h4>
+                            <p>GAAP is like traffic rules for accounting. Without traffic rules, every driver would do whatever they want — chaos, accidents, no one could predict what others would do. Similarly, without GAAP, every company could report its finances differently — some might count revenue early, hide debts, or inflate profits. GAAP says: "Everyone follows the same rules so that anyone reading financial statements can trust and compare them." In the US, the "traffic police" is the <strong>SEC</strong> (Securities and Exchange Commission) and the "rule-makers" are the <strong>FASB</strong> (Financial Accounting Standards Board).</p>
+                        </div>
+                        <div class="info-box university">
+                            <h4>🎓 University-Level</h4>
+                            <p><strong>GAAP (Generally Accepted Accounting Principles)</strong> is the set of accounting standards, conventions, and rules that companies must follow when preparing their financial statements. In the United States, GAAP is established primarily by the <strong>Financial Accounting Standards Board (FASB)</strong>, a private-sector body recognized by the SEC as the authoritative standard-setter.</p>
+                            <p><strong>Key institutional roles:</strong></p>
+                            <ul>
+                                <li><strong>FASB:</strong> Creates and updates accounting standards (codified as ASC — Accounting Standards Codification). Operates through a due-process system involving exposure drafts, public comment periods, and board votes.</li>
+                                <li><strong>SEC:</strong> Has legal authority over financial reporting for all publicly traded companies in the US. Delegates standard-setting to FASB but retains override power. Reviews company filings and brings enforcement actions against fraudulent reporting.</li>
+                                <li><strong>AICPA:</strong> Professional body for CPAs; historically set accounting standards before FASB was established in 1973.</li>
+                                <li><strong>PCAOB:</strong> Oversees auditors of public companies, established post-Enron by the Sarbanes-Oxley Act (2002).</li>
+                            </ul>
+                            <p><strong>Why standardization matters:</strong> Without common standards, financial statements would be non-comparable. If Company A recognizes revenue at the point of sale and Company B recognizes it at the point of shipment, comparing their revenue figures is meaningless. GAAP ensures that when an investor compares Apple to Microsoft, the numbers are prepared on the same basis, enabling meaningful analysis and efficient capital allocation.</p>
+                        </div>
+                        <div class="info-box takeaway">
+                            <h4>💡 Key Takeaway</h4>
+                            <p>GAAP provides a common set of rules that ensures financial statements are consistent, comparable, and trustworthy. FASB sets the standards, SEC enforces them, and PCAOB oversees the auditors. Without these standards, capital markets could not function efficiently.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ── C2: Revenue Recognition & Historical Cost ── -->
+                <div class="topic-card">
+                    <h3 class="topic-title">C2: Revenue Recognition (ASC 606) & Historical Cost Principle</h3>
+                    <div class="topic-body">
+                        <div class="info-box university">
+                            <h4>🎓 ASC 606: The Five-Step Revenue Recognition Model</h4>
+                            <p>ASC 606 (Revenue from Contracts with Customers) became effective in 2018 and represents the most significant change in revenue recognition in decades. It applies to virtually all contracts with customers across all industries. The five steps are:</p>
+                            <p><strong>Step 1: Identify the Contract</strong> — A contract exists when it's approved by both parties, rights and payment terms are identifiable, the contract has commercial substance, and collection is probable.</p>
+                            <p><strong>Step 2: Identify Performance Obligations</strong> — A performance obligation is a promise to transfer a distinct good or service. A smartphone sale might have two obligations: (a) the device itself and (b) a 1-year software update promise.</p>
+                            <p><strong>Step 3: Determine the Transaction Price</strong> — The amount the entity expects to receive, considering variable consideration (discounts, rebates, refunds), time value of money, and non-cash consideration.</p>
+                            <p><strong>Step 4: Allocate the Price to Performance Obligations</strong> — Based on relative standalone selling prices. If the phone sells standalone for ₹60,000 and software updates for ₹10,000, the allocation would be 6:1.</p>
+                            <p><strong>Step 5: Recognize Revenue as Obligations Are Satisfied</strong> — Either at a point in time (when customer obtains control — e.g., delivery of the phone) or over time (as benefits are simultaneously received — e.g., software updates over 12 months).</p>
+                        </div>
+                        <div class="info-box university">
+                            <h4>🎓 Historical Cost Principle</h4>
+                            <p>The <strong>Historical Cost Principle</strong> requires assets to be recorded at their original acquisition cost, not their current market value. If a company purchased land in 1990 for ₹10 lakhs, it remains on the books at ₹10 lakhs even if current market value is ₹5 crore. The rationale is objectivity — purchase price is verifiable (there's a receipt, a contract), while market value is subjective and fluctuates.</p>
+                            <p><strong>The Fair Value Debate:</strong> Critics argue historical cost is outdated — it makes balance sheets unreliable for decision-making. Why show land at ₹10 lakhs when everyone knows it's worth ₹5 crore? IFRS increasingly favors fair value measurements (revaluation of PP&E, investment properties at fair value). GAAP takes a mixed approach — some items (trading securities, derivatives) are at fair value, while others (PP&E, inventory) generally remain at historical cost (with impairment testing). The 2008 financial crisis intensified this debate — critics of fair value argued that "mark-to-market" accounting forced banks to record massive losses on mortgage securities that they intended to hold to maturity.</p>
+                        </div>
+                        <div class="info-box takeaway">
+                            <h4>💡 Key Takeaway</h4>
+                            <p>ASC 606's five-step model standardized revenue recognition globally. Historical cost provides reliability and objectivity, but the accounting profession is gradually moving toward fair value where market prices are available and reliable.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ── C3: Consistency, Materiality, Full Disclosure ── -->
+                <div class="topic-card">
+                    <h3 class="topic-title">C3: Consistency, Materiality, and Full Disclosure</h3>
+                    <div class="topic-body">
+                        <div class="info-box university">
+                            <h4>🎓 University-Level</h4>
+                            <p><strong>Consistency Principle:</strong> Once a company adopts an accounting method, it must use the same method in subsequent periods unless there is a justifiable reason to change. If a company uses FIFO for inventory valuation, it should continue using FIFO. Changing methods is allowed but requires (a) justification that the new method is preferable, (b) disclosure of the change and its financial impact, and (c) retrospective application (restating prior periods) in most cases. This principle enables <strong>comparability over time</strong> — investors can track trends because the measurement rules haven't changed.</p>
+                            <p><strong>Materiality Principle:</strong> An item is material if its omission or misstatement could influence the economic decisions of users. There is no fixed threshold — a ₹5,000 error might be immaterial for Reliance Industries (revenue: ₹8+ lakh crore) but very material for a small startup. The SEC has cautioned against using purely quantitative thresholds (like 5% of net income) and emphasizes that materiality requires both quantitative and qualitative assessment. For example, a small error that turns a profit into a loss, or masks a trend, is material regardless of its absolute size.</p>
+                            <p><strong>Full Disclosure Principle:</strong> Financial statements must include all information necessary for a user to make an informed decision. This goes beyond the main statements — companies must provide footnotes disclosing accounting policies, contingencies, related-party transactions, subsequent events, and other critical information. A company's annual report typically has 50-100 pages of footnotes and supplementary disclosures. The concept of "information overload" is a growing concern — when is too much disclosure counterproductive?</p>
+                        </div>
+                        <div class="info-box takeaway">
+                            <h4>💡 Key Takeaway</h4>
+                            <p>Consistency allows year-over-year comparison. Materiality focuses reporting on what truly matters. Full disclosure ensures nothing important is hidden. Together, these principles make financial statements useful, relevant, and trustworthy.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ── C4: IFRS vs GAAP ── -->
+                <div class="topic-card">
+                    <h3 class="topic-title">C4: IFRS vs GAAP — Global Standards Comparison</h3>
+                    <div class="topic-body">
+                        <div class="info-box university">
+                            <h4>🎓 University-Level Comparison</h4>
+                            <table class="styled-table">
+                                <thead>
+                                    <tr><th>Feature</th><th>US GAAP</th><th>IFRS</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td><strong>Approach</strong></td><td>Rules-based (detailed, specific guidance)</td><td>Principles-based (broader framework, more judgment)</td></tr>
+                                    <tr><td><strong>Issued By</strong></td><td>FASB</td><td>IASB (International Accounting Standards Board)</td></tr>
+                                    <tr><td><strong>Countries</strong></td><td>United States</td><td>140+ countries (EU, Australia, India — Ind AS, most of Asia, Africa, South America)</td></tr>
+                                    <tr><td><strong>Inventory Methods</strong></td><td>FIFO, LIFO, and Weighted Average allowed</td><td>FIFO and Weighted Average only — LIFO is prohibited</td></tr>
+                                    <tr><td><strong>Inventory Write-Down</strong></td><td>Write-down is permanent; reversal NOT allowed</td><td>Reversal of write-down allowed (up to original cost)</td></tr>
+                                    <tr><td><strong>Development Costs</strong></td><td>Generally expensed immediately (except software)</td><td>Capitalized if specific criteria are met (technical feasibility, intent to complete, etc.)</td></tr>
+                                    <tr><td><strong>PP&E Measurement</strong></td><td>Historical cost only (with impairment)</td><td>Historical cost OR revaluation model (fair value)</td></tr>
+                                    <tr><td><strong>Revenue Recognition</strong></td><td>ASC 606 (five-step model)</td><td>IFRS 15 (virtually identical to ASC 606)</td></tr>
+                                    <tr><td><strong>Lease Accounting</strong></td><td>ASC 842 (two models: operating and finance)</td><td>IFRS 16 (single model: all leases on balance sheet)</td></tr>
+                                    <tr><td><strong>Financial Statement Format</strong></td><td>Specific SEC requirements</td><td>General guidelines; more flexibility</td></tr>
+                                </tbody>
+                            </table>
+                            <p><strong>Convergence Efforts:</strong> Since 2002, FASB and IASB have been working on convergence — aligning the two sets of standards to reduce differences. Major successes include the joint revenue recognition standard (ASC 606/IFRS 15) and the lease standards (ASC 842/IFRS 16). However, full convergence remains elusive, and the US has not adopted IFRS. India adopted IFRS-converged standards (called Ind AS) starting in 2015-16 for large companies.</p>
+                        </div>
+                        <div class="info-box takeaway">
+                            <h4>💡 Key Takeaway</h4>
+                            <p>GAAP is rules-based and US-centric; IFRS is principles-based and used globally. Key differences exist in inventory (LIFO), development costs, and asset revaluation. Convergence is ongoing but incomplete.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ── C5: Fraud Cases ── -->
+                <div class="topic-card">
+                    <h3 class="topic-title">C5: Accounting Fraud — Enron and Satyam</h3>
+                    <div class="topic-body">
+                        <div class="info-box university">
+                            <h4>🎓 Case 1: Enron — The Biggest Corporate Fraud in US History</h4>
+                            <p><strong>Background:</strong> Enron Corporation was a Houston-based energy company that was once the 7th largest company in America by revenue. At its peak in 2000, Enron reported revenues of $101 billion and was valued at $68 billion. Fortune magazine named it "America's Most Innovative Company" six years in a row.</p>
+                            <p><strong>The Fraud:</strong> Enron's fraud was multi-layered:</p>
+                            <ul>
+                                <li><strong>Special Purpose Entities (SPEs):</strong> Enron created thousands of off-balance-sheet entities (like "Chewco" and "LJM") to hide billions in debt and toxic assets. These SPEs were technically separate companies, but Enron guaranteed their debts — a fact hidden from investors. Under GAAP, these should have been consolidated into Enron's financial statements, but auditors and management exploited loopholes.</li>
+                                <li><strong>Mark-to-Market Accounting Abuse:</strong> Enron used mark-to-market accounting to record the <em>entire estimated future profit</em> of long-term energy contracts on the day the deal was signed — even when no cash had been received and the actual profit was uncertain. A 20-year gas contract's projected revenue was booked as income on Day 1.</li>
+                                <li><strong>Revenue Manipulation:</strong> Enron booked gross revenue on energy trades (the full value of both sides) rather than net revenue (the commission), artificially inflating revenue by tens of billions.</li>
+                            </ul>
+                            <p><strong>Arthur Andersen's Role:</strong> Arthur Andersen, one of the "Big Five" accounting firms, served as both Enron's auditor and consultant — a massive conflict of interest. Andersen earned $25 million in audit fees and $27 million in consulting fees from Enron in 2000 alone. When the scandal broke, Andersen employees shredded tons of Enron-related documents. Andersen was convicted of obstruction of justice in 2002, surrendered its CPA licenses, and ceased operations — destroying an 89-year-old firm with 85,000 employees.</p>
+                            <p><strong>Aftermath:</strong> Enron filed for <strong>$63.4 billion bankruptcy</strong> on December 2, 2001 — the largest bankruptcy in US history at that time. 20,000 employees lost their jobs, many lost their entire retirement savings (heavily invested in Enron stock). CEO Jeffrey Skilling was sentenced to 24 years in prison; CFO Andrew Fastow received 6 years. Chairman Kenneth Lay was convicted but died before sentencing. The scandal led directly to the <strong>Sarbanes-Oxley Act of 2002 (SOX)</strong>, which strengthened corporate governance, auditor independence, and financial disclosure requirements for all US public companies.</p>
+                        </div>
+                        <div class="info-box university">
+                            <h4>🎓 Case 2: Satyam Computer Services — India's Enron</h4>
+                            <p><strong>Background:</strong> Satyam Computer Services was India's fourth-largest IT company, listed on both the BSE and NYSE, with 53,000 employees and operations in 66 countries. In 2008, the World Council for Corporate Governance awarded Satyam the "Golden Peacock Award" for Corporate Governance — an irony that would soon become legendary.</p>
+                            <p><strong>The Fraud:</strong> On January 7, 2009, Satyam's founder and Chairman <strong>Ramalinga Raju</strong> wrote a stunning confession letter to the Board of Directors, SEBI, and the stock exchanges, revealing:</p>
+                            <ul>
+                                <li><strong>₹7,136 crore (~$1.47 billion) in fictitious cash balances</strong> — Satyam's balance sheet showed ₹5,361 crore in bank balances that simply did not exist. Fixed deposits of ₹376 crore were fabricated.</li>
+                                <li><strong>Inflated revenues:</strong> Q2 FY2009 revenue was overstated by ₹588 crore (26% was fictitious). Over 7 years, Satyam had progressively inflated its financials.</li>
+                                <li><strong>Fictitious employees:</strong> Satyam claimed 53,000 employees but only ~40,000 actually existed. Salaries for ~13,000 ghost employees were diverted to accounts controlled by Raju's family.</li>
+                                <li><strong>Understated liabilities:</strong> Accrued liabilities were understated by ₹1,230 crore.</li>
+                            </ul>
+                            <p>In his confession letter, Raju wrote: <em>"It was like riding a tiger, not knowing how to get off without being eaten."</em> He explained that the initial inflation was small but grew quarter after quarter to meet analyst expectations.</p>
+                            <p><strong>Auditor's Role:</strong> PricewaterhouseCoopers (PwC) was Satyam's auditor. PwC India was fined ₹13.5 crore by SEBI and banned from auditing listed companies for 2 years. Two PwC partners were charged with complicity. The fraud raised serious questions about the effectiveness of external audits — how could billions in fictitious cash go undetected for years?</p>
+                            <p><strong>Aftermath:</strong> Ramalinga Raju was arrested and eventually sentenced to 7 years in prison (later reduced). Satyam was acquired by Tech Mahindra in 2009 for approximately ₹5,900 crore and rebranded. SEBI strengthened corporate governance norms, and India accelerated the adoption of Indian Accounting Standards (Ind AS) aligned with IFRS.</p>
+                        </div>
+                        <div class="info-box takeaway">
+                            <h4>💡 Key Takeaway</h4>
+                            <p>Enron and Satyam demonstrate that accounting fraud has devastating consequences — destroying companies, jobs, and retirement savings. They highlight the critical importance of auditor independence, robust corporate governance, and the role of accounting standards in maintaining market trust. These cases led to landmark regulatory reforms (SOX in the US, strengthened SEBI norms in India).</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════════════════════════ -->
+        <!-- PRACTICE SECTION                                               -->
+        <!-- ═══════════════════════════════════════════════════════════════ -->
+        <section class="module-section" id="practice">
+            <div class="module-header" onclick="toggleModule('practice-content')">
+                <h2><span class="module-icon">✍️</span> Practice Questions & Problems</h2>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="module-content" id="practice-content">
+
+                <h3 style="margin: 2rem 0 1rem; color: var(--accent-primary, #7c5cff);">Section 1: Conceptual MCQs (Level 1 — Basic)</h3>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q1</span><span class="difficulty-badge level-1">Basic</span></div>
+                    <p class="question-text">Accounting is best defined as:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) The process of recording cash transactions only</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">B) An information system that identifies, records, and communicates economic events to interested users</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) A method of tax computation used by governments</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) The process of auditing financial statements</div>
+                    </div>
+                    <div class="explanation">The AAA definition emphasizes accounting as an information system with three functions: identifying, recording (measuring), and communicating economic events. It is broader than just recording cash or computing taxes.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q2</span><span class="difficulty-badge level-1">Basic</span></div>
+                    <p class="question-text">Who is known as the "Father of Accounting"?</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) Adam Smith</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">B) Luca Pacioli</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) Leonardo da Vinci</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) Josiah Wedgwood</div>
+                    </div>
+                    <div class="explanation">Luca Pacioli published the first systematic description of double-entry bookkeeping in his 1494 work "Summa de Arithmetica." While he didn't invent the system, he was the first to document it comprehensively.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q3</span><span class="difficulty-badge level-1">Basic</span></div>
+                    <p class="question-text">The accounting equation is:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) Assets = Liabilities − Equity</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">B) Assets + Liabilities = Equity</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">C) Assets = Liabilities + Owners' Equity</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) Revenue − Expenses = Assets</div>
+                    </div>
+                    <div class="explanation">The fundamental accounting equation states that what a company owns (assets) equals what it owes to outsiders (liabilities) plus what belongs to owners (equity). This equation must always balance.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q4</span><span class="difficulty-badge level-1">Basic</span></div>
+                    <p class="question-text">Which of the following is an example of an internal user of accounting information?</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) A bank evaluating a loan application</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">B) The company's marketing manager reviewing the advertising budget</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) A financial analyst issuing a stock recommendation</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) The Income Tax Department conducting an assessment</div>
+                    </div>
+                    <div class="explanation">Internal users are people within the organization — managers, executives, employees. Banks, analysts, and tax authorities are all external users.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q5</span><span class="difficulty-badge level-1">Basic</span></div>
+                    <p class="question-text">The "scorekeeping" function of accounting refers to:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="true">A) Faithfully recording and reporting past financial events</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">B) Forecasting future revenue trends</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) Highlighting areas needing management attention</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) Solving pricing and product mix decisions</div>
+                    </div>
+                    <div class="explanation">Scorekeeping is the traditional recording and reporting function. Attention-directing highlights areas needing focus. Problem-solving supports decision-making.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q6</span><span class="difficulty-badge level-1">Basic</span></div>
+                    <p class="question-text">Financial accounting differs from managerial accounting primarily because financial accounting:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) Is prepared only for internal managers</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">B) Does not need to follow any standards</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">C) Must follow GAAP/IFRS and is intended for external users</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) Focuses on future projections rather than historical data</div>
+                    </div>
+                    <div class="explanation">Financial accounting follows mandatory standards (GAAP/IFRS) and serves external users. Managerial accounting is internal, unregulated, and forward-looking.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q7</span><span class="difficulty-badge level-1">Basic</span></div>
+                    <p class="question-text">The first step in the accounting cycle is:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) Posting to the ledger</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">B) Preparing the trial balance</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">C) Identifying and analyzing transactions</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) Making adjusting entries</div>
+                    </div>
+                    <div class="explanation">The cycle begins with identifying which business events qualify as accountable transactions that should be recorded in the accounting system.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q8</span><span class="difficulty-badge level-1">Basic</span></div>
+                    <p class="question-text">In double-entry bookkeeping, if you debit Cash, what must happen?</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) Another asset must also be debited</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">B) One or more other accounts must be credited for the same total amount</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) Nothing else needs to happen</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) Cash must be credited in the next period</div>
+                    </div>
+                    <div class="explanation">The double-entry system requires that total debits equal total credits for every transaction. If Cash is debited, there must be corresponding credits of equal value.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q9</span><span class="difficulty-badge level-1">Basic</span></div>
+                    <p class="question-text">Under accrual accounting, revenue is recognized when:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) Cash is received from the customer</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">B) The performance obligation is satisfied (goods delivered or services rendered)</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) The customer places an order</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) The invoice is sent to the customer</div>
+                    </div>
+                    <div class="explanation">Under accrual basis (required by GAAP), revenue is recognized when earned — when the performance obligation to the customer is satisfied, regardless of when cash is received.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q10</span><span class="difficulty-badge level-1">Basic</span></div>
+                    <p class="question-text">The matching principle requires that:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) Assets be matched with liabilities</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">B) Expenses be recognized in the same period as the revenue they help generate</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) Debits always equal credits</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) Cash inflows match cash outflows</div>
+                    </div>
+                    <div class="explanation">The matching principle ensures that expenses incurred to generate revenue are recorded in the same period as that revenue, providing an accurate picture of profitability.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q11</span><span class="difficulty-badge level-1">Basic</span></div>
+                    <p class="question-text">GAAP stands for:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="true">A) Generally Accepted Accounting Principles</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">B) Global Accounting and Auditing Practices</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) Government Approved Accounting Procedures</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) General Accounting Assessment Protocol</div>
+                    </div>
+                    <div class="explanation">GAAP = Generally Accepted Accounting Principles. It is the standard framework for financial accounting in the US and several other countries.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q12</span><span class="difficulty-badge level-1">Basic</span></div>
+                    <p class="question-text">Which organization sets accounting standards in the United States?</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) SEC</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">B) FASB</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) IASB</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) PCAOB</div>
+                    </div>
+                    <div class="explanation">FASB (Financial Accounting Standards Board) sets US GAAP. SEC has oversight authority but delegates standard-setting to FASB. IASB sets IFRS. PCAOB oversees auditors.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q13</span><span class="difficulty-badge level-1">Basic</span></div>
+                    <p class="question-text">The conservatism principle states that:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) Always choose the method that shows the highest profit</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">B) Only record transactions when cash is involved</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">C) When in doubt, choose the option that understates assets and income</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) Record the same amount of revenue and expense each period</div>
+                    </div>
+                    <div class="explanation">Conservatism/prudence means recognizing losses as soon as they're probable but not recognizing gains until they're realized. This prevents overly optimistic reporting.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q14</span><span class="difficulty-badge level-1">Basic</span></div>
+                    <p class="question-text">Which of the following is NOT a current asset?</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) Cash</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">B) Accounts Receivable</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">C) Building</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) Inventory</div>
+                    </div>
+                    <div class="explanation">A building is a non-current (fixed) asset because it is not expected to be converted to cash within 12 months. Cash, receivables, and inventory are all current assets.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q15</span><span class="difficulty-badge level-1">Basic</span></div>
+                    <p class="question-text">Closing entries are made to:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) Record adjusting entries for accruals</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">B) Reset temporary accounts (revenue, expenses) to zero for the next period</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) Prepare the trial balance</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) Record the purchase of long-term assets</div>
+                    </div>
+                    <div class="explanation">Closing entries transfer the balances of temporary accounts (revenues, expenses, dividends) to Retained Earnings, resetting them to zero for the new accounting period.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q16</span><span class="difficulty-badge level-1">Basic</span></div>
+                    <p class="question-text">The historical cost principle requires assets to be recorded at:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="true">A) Their original purchase price</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">B) Their current market value</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) Their replacement cost</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) The average of purchase price and market value</div>
+                    </div>
+                    <div class="explanation">Historical cost principle records assets at acquisition cost because it is objective and verifiable, even though market values may change over time.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q17</span><span class="difficulty-badge level-1">Basic</span></div>
+                    <p class="question-text">In the Enron scandal, what were SPEs used for?</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) Paying employee bonuses</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">B) Hiding debt and losses off the balance sheet</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) Managing international tax obligations</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) Improving customer service operations</div>
+                    </div>
+                    <div class="explanation">Enron used Special Purpose Entities (SPEs) to move debt and toxic assets off its balance sheet, making the company appear more financially healthy than it actually was.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q18</span><span class="difficulty-badge level-1">Basic</span></div>
+                    <p class="question-text">Which accounting firm was destroyed due to its role in the Enron scandal?</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) Deloitte</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">B) PricewaterhouseCoopers</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">C) Arthur Andersen</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) KPMG</div>
+                    </div>
+                    <div class="explanation">Arthur Andersen was convicted of obstruction of justice for shredding Enron-related documents and surrendered its CPA licenses, ending the 89-year-old firm.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q19</span><span class="difficulty-badge level-1">Basic</span></div>
+                    <p class="question-text">In the Satyam fraud, the primary method of manipulation was:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="true">A) Creating fictitious cash balances and inflating revenue</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">B) Understating revenue to avoid taxes</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) Overstating liabilities to reduce apparent profits</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) Using aggressive depreciation methods</div>
+                    </div>
+                    <div class="explanation">Satyam's fraud centered on fictitious bank balances (₹7,136 crore that didn't exist), inflated revenues, and ghost employees whose salaries were diverted to the Raju family.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q20</span><span class="difficulty-badge level-1">Basic</span></div>
+                    <p class="question-text">The full disclosure principle requires:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) That all accounting records be available to the public</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">B) That financial statements include all information necessary for informed decision-making</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) That companies disclose their trade secrets</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) That only material items be reported</div>
+                    </div>
+                    <div class="explanation">Full disclosure requires that anything that could influence a user's decision must be disclosed — either in the financial statements themselves or in the accompanying footnotes.</div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem; color: var(--accent-primary, #7c5cff);">Section 2: BITS Pilani Level MCQs (Level 2)</h3>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q21</span><span class="difficulty-badge level-2">BITS</span></div>
+                    <p class="question-text">A company receives ₹3,00,000 advance from a client for services to be provided over the next 6 months. At the time of receipt, the correct journal entry is:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) Debit Service Revenue ₹3,00,000; Credit Cash ₹3,00,000</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">B) Debit Cash ₹3,00,000; Credit Unearned Service Revenue ₹3,00,000</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) Debit Cash ₹3,00,000; Credit Service Revenue ₹3,00,000</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) Debit Accounts Receivable ₹3,00,000; Credit Service Revenue ₹3,00,000</div>
+                    </div>
+                    <div class="explanation">The cash is received before the service is performed, so revenue has NOT been earned yet. The company has an obligation to provide future services — this creates a liability (Unearned Revenue). Only as services are performed each month (₹50,000/month) will Unearned Revenue be reduced and Service Revenue recognized.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q22</span><span class="difficulty-badge level-2">BITS</span></div>
+                    <p class="question-text">On December 31, a company has earned ₹80,000 in interest on its bank deposit, but the interest will only be received on January 15 of the next year. The adjusting entry on December 31 is:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="true">A) Debit Interest Receivable ₹80,000; Credit Interest Revenue ₹80,000</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">B) Debit Cash ₹80,000; Credit Interest Revenue ₹80,000</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) Debit Interest Expense ₹80,000; Credit Cash ₹80,000</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) No entry needed until cash is received</div>
+                    </div>
+                    <div class="explanation">Under accrual accounting, the interest has been earned in the current period even though cash hasn't been received. An accrual adjusting entry records the receivable (asset) and the revenue. This is a classic accrued revenue adjustment.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q23</span><span class="difficulty-badge level-2">BITS</span></div>
+                    <p class="question-text">Which of the following would NOT affect the accounting equation?</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) Purchasing inventory on credit</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">B) Collecting cash from a customer who owed money</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">C) Signing a contract to purchase equipment next month</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) Paying off a bank loan</div>
+                    </div>
+                    <div class="explanation">Signing a contract (an executory contract where neither party has performed) does not create an accountable transaction — no asset, liability, or equity has changed. The transaction occurs when the equipment is actually received or payment is made.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q24</span><span class="difficulty-badge level-2">BITS</span></div>
+                    <p class="question-text">If a company changes its inventory valuation method from FIFO to Weighted Average, the consistency principle requires:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) The company must reverse the change within one year</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">B) The company does not need to disclose the change</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">C) The company must justify the change and disclose its financial impact</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) The change is not allowed under any circumstances</div>
+                    </div>
+                    <div class="explanation">Changes in accounting methods are allowed if justifiable (the new method is preferable). However, the company must disclose the nature of the change, the reason, and the financial impact on current and prior periods.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q25</span><span class="difficulty-badge level-2">BITS</span></div>
+                    <p class="question-text">A trial balance will NOT detect which of the following errors?</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) A debit entry posted without a corresponding credit</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">B) A transaction recorded in the wrong account but with correct debit and credit amounts</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) A transaction where the debit amount differs from the credit amount</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) An addition error in one account's balance</div>
+                    </div>
+                    <div class="explanation">A trial balance only checks that total debits = total credits. If a ₹5,000 utility expense is incorrectly debited to Rent Expense instead of Utility Expense, the trial balance still balances — this is called an "error of commission" and cannot be detected by a trial balance.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q26</span><span class="difficulty-badge level-2">BITS</span></div>
+                    <p class="question-text">Under IFRS, LIFO inventory valuation is:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) Required for all companies</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">B) Allowed but discouraged</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">C) Prohibited</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) Allowed only for manufacturing companies</div>
+                    </div>
+                    <div class="explanation">IFRS prohibits LIFO (Last-In, First-Out) because it can result in outdated inventory costs on the balance sheet. Only FIFO and Weighted Average are permitted under IFRS/IAS 2.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q27</span><span class="difficulty-badge level-2">BITS</span></div>
+                    <p class="question-text">The Sarbanes-Oxley Act (SOX) was enacted primarily in response to:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) The 2008 financial crisis</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">B) The Enron and WorldCom scandals</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) The adoption of IFRS globally</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) The dot-com bubble burst</div>
+                    </div>
+                    <div class="explanation">SOX (2002) was a direct legislative response to Enron, WorldCom, and other corporate frauds. It established the PCAOB, required CEO/CFO certification of financial statements, and strengthened internal control requirements.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q28</span><span class="difficulty-badge level-2">BITS</span></div>
+                    <p class="question-text">A company pays ₹1,20,000 for a 12-month insurance policy on April 1. On December 31, the adjusting entry should:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="true">A) Debit Insurance Expense ₹90,000; Credit Prepaid Insurance ₹90,000</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">B) Debit Insurance Expense ₹1,20,000; Credit Prepaid Insurance ₹1,20,000</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) Debit Prepaid Insurance ₹30,000; Credit Insurance Expense ₹30,000</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) Debit Insurance Expense ₹30,000; Credit Cash ₹30,000</div>
+                    </div>
+                    <div class="explanation">From April 1 to December 31 = 9 months expired. Monthly cost = ₹1,20,000 ÷ 12 = ₹10,000. Expired portion = 9 × ₹10,000 = ₹90,000. This amount moves from Prepaid Insurance (asset) to Insurance Expense. The remaining ₹30,000 stays as Prepaid Insurance on the balance sheet.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q29</span><span class="difficulty-badge level-2">BITS</span></div>
+                    <p class="question-text">Under ASC 606, revenue for a one-year software license sold for $10,000 with included technical support should be:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) Recognized entirely at the time of sale</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">B) Recognized entirely at the end of the year</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">C) Allocated between the license and support obligations and recognized as each is satisfied</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) Deferred until the support period ends</div>
+                    </div>
+                    <div class="explanation">Under ASC 606's five-step model, the license and technical support are likely separate performance obligations. The transaction price must be allocated based on standalone selling prices, with the license recognized at the point of transfer and support recognized over the service period.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q30</span><span class="difficulty-badge level-2">BITS</span></div>
+                    <p class="question-text">Cost accounting serves as a bridge between:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="true">A) Financial accounting and managerial accounting</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">B) Tax accounting and auditing</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) GAAP and IFRS</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) Government accounting and forensic accounting</div>
+                    </div>
+                    <div class="explanation">Cost accounting provides product/service cost data used both in financial accounting (for inventory valuation and COGS on the income statement) and in managerial accounting (for pricing, budgeting, and decision-making).</div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem; color: var(--accent-primary, #7c5cff);">Section 3: CFA-Style MCQs (Level 4)</h3>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q31</span><span class="difficulty-badge level-4">CFA</span></div>
+                    <p class="question-text">A company records revenue at the point of shipment rather than delivery. Compared to recognizing at delivery, in a period of increasing sales, this policy will most likely:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="true">A) Overstate current period revenue and assets</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">B) Understate current period revenue and overstate liabilities</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) Have no effect on revenue but overstate expenses</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) Understate assets and overstate equity</div>
+                    </div>
+                    <div class="explanation">Recognizing revenue at shipment (earlier than delivery) accelerates revenue recognition. In a period of increasing sales, items shipped near period-end but not yet delivered would be counted as revenue — overstating revenue and creating accounts receivable (overstating assets) relative to the delivery-based approach.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q32</span><span class="difficulty-badge level-4">CFA</span></div>
+                    <p class="question-text">Under IFRS, a company revalues its building upward by €5 million. This revaluation will most likely be reported in:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) The income statement as a gain</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">B) Other comprehensive income (OCI) as a revaluation surplus</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) The cash flow statement as investing activity</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) Retained earnings directly</div>
+                    </div>
+                    <div class="explanation">Under IFRS IAS 16, upward revaluations of PP&E are credited to Other Comprehensive Income (OCI) and accumulated in a revaluation surplus within equity — not through the income statement. Only if a previous impairment loss on the same asset exists can part of the revaluation go through profit or loss.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q33</span><span class="difficulty-badge level-4">CFA</span></div>
+                    <p class="question-text">An analyst comparing a US GAAP company using LIFO with an IFRS company is most likely to face challenges because:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) Revenue recognition rules differ significantly</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">B) LIFO results in lower inventory values and higher COGS during inflation, distorting comparability</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) IFRS companies don't report inventory on the balance sheet</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) GAAP requires inventory at fair value while IFRS uses historical cost</div>
+                    </div>
+                    <div class="explanation">During inflation, LIFO charges the most recent (higher) costs to COGS, resulting in lower reported inventory and lower gross profit compared to FIFO. Since IFRS prohibits LIFO, an IFRS company using FIFO will show higher inventory and higher gross profit — making direct comparison misleading. Analysts must adjust using the LIFO reserve disclosed in footnotes.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q34</span><span class="difficulty-badge level-4">CFA</span></div>
+                    <p class="question-text">A company capitalizes development costs under IFRS. Compared to a similar company that expenses all R&D under US GAAP, the capitalizing company will most likely report:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="true">A) Higher assets, higher net income in early years, and lower net income in later years due to amortization</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">B) Lower assets and higher net income in all periods</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) No difference in net income over the asset's life</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) Higher assets and higher net income in all periods</div>
+                    </div>
+                    <div class="explanation">Capitalization creates an intangible asset (higher assets). In early years, the capitalized amount is not expensed, resulting in higher net income. In later years, amortization of the capitalized amount creates additional expense. Over the total life, total expense is the same, but the timing differs — a classic CFA-level distinction.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q35</span><span class="difficulty-badge level-4">CFA</span></div>
+                    <p class="question-text">The quality of earnings is most likely decreased by:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) Using conservative accounting estimates consistently</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">B) Generating cash flow from operations that exceeds net income</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">C) Changing accounting methods to increase reported income</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) Matching expenses to the period in which revenue is earned</div>
+                    </div>
+                    <div class="explanation">Changing accounting methods to boost reported income is a red flag for earnings quality. High-quality earnings are characterized by conservative estimates, strong operating cash flow relative to net income, and consistent application of accounting policies.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q36</span><span class="difficulty-badge level-4">CFA</span></div>
+                    <p class="question-text">A company reports inventory of $50 million using LIFO. The LIFO reserve is $12 million. What is the approximate FIFO inventory value?</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) $38 million</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">B) $62 million</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) $50 million</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) $44 million</div>
+                    </div>
+                    <div class="explanation">FIFO Inventory = LIFO Inventory + LIFO Reserve = $50M + $12M = $62 million. The LIFO reserve represents the cumulative difference between FIFO and LIFO inventory values. This adjustment is essential for comparing LIFO companies with FIFO/IFRS companies.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q37</span><span class="difficulty-badge level-4">CFA</span></div>
+                    <p class="question-text">A company reports a contingent liability for a pending lawsuit. Under GAAP, this liability should be:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) Always recorded on the balance sheet regardless of probability</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">B) Recorded if the loss is probable and the amount is reasonably estimable; otherwise disclosed</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) Ignored until the lawsuit is settled</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) Recorded only if the amount exceeds 5% of total liabilities</div>
+                    </div>
+                    <div class="explanation">Under ASC 450, contingent losses are: (1) Accrued (recorded) if probable and estimable; (2) Disclosed in footnotes if reasonably possible; (3) Neither recorded nor disclosed if remote. This reflects the conservatism principle — recognize probable losses but not uncertain gains.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q38</span><span class="difficulty-badge level-4">CFA</span></div>
+                    <p class="question-text">A company's operating cash flow significantly exceeds its net income over multiple years. This most likely indicates:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="true">A) High non-cash expenses like depreciation and a strong cash-generating business</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">B) Aggressive revenue recognition policies</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) Overstated assets on the balance sheet</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) Declining business performance</div>
+                    </div>
+                    <div class="explanation">Operating cash flow > net income typically means the company has large non-cash charges (depreciation, amortization) that reduce net income but don't reduce cash. This is common in capital-intensive businesses and is generally a positive indicator of earnings quality.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q39</span><span class="difficulty-badge level-4">CFA</span></div>
+                    <p class="question-text">An analyst suspects a company is engaging in "channel stuffing" (shipping excess inventory to distributors at period-end). The most useful metric to detect this would be:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) Inventory turnover ratio</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">B) Days Sales Outstanding (DSO) trending upward compared to industry peers</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) Gross margin percentage</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) Current ratio</div>
+                    </div>
+                    <div class="explanation">Channel stuffing inflates revenue by pushing products to distributors who haven't actually sold them to end customers. This creates large receivables as distributors defer payment. DSO (Accounts Receivable / Daily Revenue) trending upward — especially faster than peers — is a classic red flag for channel stuffing.</div>
+                </div>
+
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q40</span><span class="difficulty-badge level-4">CFA</span></div>
+                    <p class="question-text">The convergence of IFRS and US GAAP has been most successful in the area of:</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="false">A) Inventory valuation methods</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="true">B) Revenue recognition standards (ASC 606/IFRS 15)</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) Treatment of development costs</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) Measurement of property, plant, and equipment</div>
+                    </div>
+                    <div class="explanation">The joint revenue recognition project resulted in ASC 606 (GAAP) and IFRS 15, which are virtually identical and represent the most successful convergence achievement. Significant differences remain in inventory (LIFO), R&D, and PP&E measurement.</div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem; color: var(--accent-primary, #7c5cff);">Section 4: Numerical Problems</h3>
+
+                <div class="numerical-card">
+                    <div class="question-header"><span class="question-number">N1</span><span class="difficulty-badge level-1">Basic</span></div>
+                    <p class="question-text">A business starts with owner's capital of ₹5,00,000. It earns revenue of ₹3,00,000 and incurs expenses of ₹1,80,000. The owner withdraws ₹50,000. Calculate the ending owner's equity.</p>
+                    <button class="solve-btn" onclick="toggleSolution(this)">Show Solution</button>
+                    <div class="solution">
+                        <h4>Solution:</h4>
+                        <p><strong>Step 1:</strong> Calculate Net Income = Revenue − Expenses = ₹3,00,000 − ₹1,80,000 = ₹1,20,000</p>
+                        <p><strong>Step 2:</strong> Ending Equity = Beginning Capital + Net Income − Drawings</p>
+                        <p>= ₹5,00,000 + ₹1,20,000 − ₹50,000 = ₹5,70,000</p>
+                        <p class="answer"><strong>Answer: ₹5,70,000</strong></p>
+                    </div>
+                </div>
+
+                <div class="numerical-card">
+                    <div class="question-header"><span class="question-number">N2</span><span class="difficulty-badge level-1">Basic</span></div>
+                    <p class="question-text">Total assets of a company are ₹15,00,000. Total liabilities are ₹9,00,000. What is the shareholders' equity? If the company then borrows ₹3,00,000 from a bank, what are the new totals?</p>
+                    <button class="solve-btn" onclick="toggleSolution(this)">Show Solution</button>
+                    <div class="solution">
+                        <h4>Solution:</h4>
+                        <p><strong>Step 1:</strong> Shareholders' Equity = Assets − Liabilities = ₹15,00,000 − ₹9,00,000 = ₹6,00,000</p>
+                        <p><strong>Step 2:</strong> Bank borrowing increases Cash (Asset ↑) and Bank Loan (Liability ↑) by ₹3,00,000 each.</p>
+                        <p>New Assets = ₹15,00,000 + ₹3,00,000 = ₹18,00,000</p>
+                        <p>New Liabilities = ₹9,00,000 + ₹3,00,000 = ₹12,00,000</p>
+                        <p>Equity remains = ₹6,00,000 (unchanged — borrowing doesn't affect equity)</p>
+                        <p>Verification: ₹18,00,000 = ₹12,00,000 + ₹6,00,000 ✓</p>
+                        <p class="answer"><strong>Answer: Equity = ₹6,00,000; New Assets = ₹18,00,000; New Liabilities = ₹12,00,000</strong></p>
+                    </div>
+                </div>
+
+                <div class="numerical-card">
+                    <div class="question-header"><span class="question-number">N3</span><span class="difficulty-badge level-2">BITS</span></div>
+                    <p class="question-text">Prepare journal entries for the following transactions of M/s Sharma Enterprises during January 2024:
+                    (a) Jan 1: Sharma invests ₹10,00,000 cash to start the business
+                    (b) Jan 5: Purchases equipment for ₹3,00,000 cash
+                    (c) Jan 10: Provides consulting services worth ₹2,50,000 on credit
+                    (d) Jan 15: Pays rent for the month ₹40,000
+                    (e) Jan 20: Receives ₹1,50,000 from clients (from Jan 10 transaction)
+                    (f) Jan 25: Pays salaries ₹80,000
+                    (g) Jan 31: Receives ₹1,00,000 advance for services to be provided in February</p>
+                    <button class="solve-btn" onclick="toggleSolution(this)">Show Solution</button>
+                    <div class="solution">
+                        <h4>Solution:</h4>
+                        <p><strong>(a) Jan 1 — Owner's Investment:</strong></p>
+                        <table class="styled-table"><thead><tr><th>Account</th><th>Dr (₹)</th><th>Cr (₹)</th></tr></thead>
+                        <tbody><tr><td>Cash</td><td>10,00,000</td><td></td></tr><tr><td>Owner's Capital</td><td></td><td>10,00,000</td></tr></tbody></table>
+                        <p><strong>(b) Jan 5 — Equipment Purchase:</strong></p>
+                        <table class="styled-table"><thead><tr><th>Account</th><th>Dr (₹)</th><th>Cr (₹)</th></tr></thead>
+                        <tbody><tr><td>Equipment</td><td>3,00,000</td><td></td></tr><tr><td>Cash</td><td></td><td>3,00,000</td></tr></tbody></table>
+                        <p><strong>(c) Jan 10 — Services on Credit:</strong></p>
+                        <table class="styled-table"><thead><tr><th>Account</th><th>Dr (₹)</th><th>Cr (₹)</th></tr></thead>
+                        <tbody><tr><td>Accounts Receivable</td><td>2,50,000</td><td></td></tr><tr><td>Service Revenue</td><td></td><td>2,50,000</td></tr></tbody></table>
+                        <p><strong>(d) Jan 15 — Rent Payment:</strong></p>
+                        <table class="styled-table"><thead><tr><th>Account</th><th>Dr (₹)</th><th>Cr (₹)</th></tr></thead>
+                        <tbody><tr><td>Rent Expense</td><td>40,000</td><td></td></tr><tr><td>Cash</td><td></td><td>40,000</td></tr></tbody></table>
+                        <p><strong>(e) Jan 20 — Cash Collection:</strong></p>
+                        <table class="styled-table"><thead><tr><th>Account</th><th>Dr (₹)</th><th>Cr (₹)</th></tr></thead>
+                        <tbody><tr><td>Cash</td><td>1,50,000</td><td></td></tr><tr><td>Accounts Receivable</td><td></td><td>1,50,000</td></tr></tbody></table>
+                        <p><strong>(f) Jan 25 — Salary Payment:</strong></p>
+                        <table class="styled-table"><thead><tr><th>Account</th><th>Dr (₹)</th><th>Cr (₹)</th></tr></thead>
+                        <tbody><tr><td>Salaries Expense</td><td>80,000</td><td></td></tr><tr><td>Cash</td><td></td><td>80,000</td></tr></tbody></table>
+                        <p><strong>(g) Jan 31 — Advance Received:</strong></p>
+                        <table class="styled-table"><thead><tr><th>Account</th><th>Dr (₹)</th><th>Cr (₹)</th></tr></thead>
+                        <tbody><tr><td>Cash</td><td>1,00,000</td><td></td></tr><tr><td>Unearned Service Revenue</td><td></td><td>1,00,000</td></tr></tbody></table>
+                        <p class="answer"><strong>Cash balance at Jan 31: 10,00,000 − 3,00,000 − 40,000 + 1,50,000 − 80,000 + 1,00,000 = ₹8,30,000</strong></p>
+                    </div>
+                </div>
+
+                <div class="numerical-card">
+                    <div class="question-header"><span class="question-number">N4</span><span class="difficulty-badge level-2">BITS</span></div>
+                    <p class="question-text">Using the journal entries from N3, prepare a Trial Balance for Sharma Enterprises as of January 31, 2024.</p>
+                    <button class="solve-btn" onclick="toggleSolution(this)">Show Solution</button>
+                    <div class="solution">
+                        <h4>Solution — Trial Balance as of January 31, 2024:</h4>
+                        <table class="styled-table">
+                            <thead><tr><th>Account</th><th>Debit (₹)</th><th>Credit (₹)</th></tr></thead>
+                            <tbody>
+                                <tr><td>Cash</td><td>8,30,000</td><td></td></tr>
+                                <tr><td>Accounts Receivable</td><td>1,00,000</td><td></td></tr>
+                                <tr><td>Equipment</td><td>3,00,000</td><td></td></tr>
+                                <tr><td>Owner's Capital</td><td></td><td>10,00,000</td></tr>
+                                <tr><td>Service Revenue</td><td></td><td>2,50,000</td></tr>
+                                <tr><td>Unearned Service Revenue</td><td></td><td>1,00,000</td></tr>
+                                <tr><td>Rent Expense</td><td>40,000</td><td></td></tr>
+                                <tr><td>Salaries Expense</td><td>80,000</td><td></td></tr>
+                                <tr><td><strong>TOTAL</strong></td><td><strong>13,50,000</strong></td><td><strong>13,50,000</strong></td></tr>
+                            </tbody>
+                        </table>
+                        <p>A/R = 2,50,000 − 1,50,000 = 1,00,000 (outstanding balance).</p>
+                        <p class="answer"><strong>Total Debits = Total Credits = ₹13,50,000 ✓</strong></p>
+                    </div>
+                </div>
+
+                <div class="numerical-card">
+                    <div class="question-header"><span class="question-number">N5</span><span class="difficulty-badge level-2">BITS</span></div>
+                    <p class="question-text">A machine costs ₹8,00,000 with a salvage value of ₹80,000 and useful life of 8 years. Calculate: (a) Annual straight-line depreciation, (b) Book value after 3 years, (c) Accumulated depreciation after 5 years.</p>
+                    <button class="solve-btn" onclick="toggleSolution(this)">Show Solution</button>
+                    <div class="solution">
+                        <h4>Solution:</h4>
+                        <p><strong>(a) Annual Depreciation:</strong></p>
+                        <p>$$\text{Depreciation} = \frac{\text{Cost} - \text{Salvage}}{\text{Life}} = \frac{8,00,000 - 80,000}{8} = \frac{7,20,000}{8} = ₹90,000 \text{ per year}$$</p>
+                        <p><strong>(b) Book Value after 3 years:</strong></p>
+                        <p>Accumulated Depreciation = 3 × ₹90,000 = ₹2,70,000</p>
+                        <p>Book Value = ₹8,00,000 − ₹2,70,000 = ₹5,30,000</p>
+                        <p><strong>(c) Accumulated Depreciation after 5 years:</strong></p>
+                        <p>= 5 × ₹90,000 = ₹4,50,000</p>
+                        <p class="answer"><strong>Answers: (a) ₹90,000/year (b) ₹5,30,000 (c) ₹4,50,000</strong></p>
+                    </div>
+                </div>
+
+                <div class="numerical-card">
+                    <div class="question-header"><span class="question-number">N6</span><span class="difficulty-badge level-2">BITS</span></div>
+                    <p class="question-text">On January 1, a company pays ₹2,40,000 for a 2-year insurance policy. Show the adjusting entry on December 31 of the first year, and state the Prepaid Insurance balance on the balance sheet.</p>
+                    <button class="solve-btn" onclick="toggleSolution(this)">Show Solution</button>
+                    <div class="solution">
+                        <h4>Solution:</h4>
+                        <p><strong>Step 1:</strong> Monthly insurance cost = ₹2,40,000 ÷ 24 months = ₹10,000/month</p>
+                        <p><strong>Step 2:</strong> By December 31 (Year 1), 12 months have expired: 12 × ₹10,000 = ₹1,20,000</p>
+                        <p><strong>Adjusting Entry:</strong></p>
+                        <table class="styled-table"><thead><tr><th>Account</th><th>Dr (₹)</th><th>Cr (₹)</th></tr></thead>
+                        <tbody><tr><td>Insurance Expense</td><td>1,20,000</td><td></td></tr><tr><td>Prepaid Insurance</td><td></td><td>1,20,000</td></tr></tbody></table>
+                        <p><strong>Balance Sheet:</strong> Prepaid Insurance = ₹2,40,000 − ₹1,20,000 = ₹1,20,000 (current asset representing the remaining 12 months of coverage)</p>
+                        <p class="answer"><strong>Answer: Insurance Expense = ₹1,20,000; Prepaid Insurance balance = ₹1,20,000</strong></p>
+                    </div>
+                </div>
+
+                <div class="numerical-card">
+                    <div class="question-header"><span class="question-number">N7</span><span class="difficulty-badge level-2">BITS</span></div>
+                    <p class="question-text">A company has beginning inventory of ₹2,00,000, purchases of ₹8,00,000, and ending inventory of ₹2,50,000. Calculate COGS. If sales revenue is ₹15,00,000, what is the gross profit and gross margin percentage?</p>
+                    <button class="solve-btn" onclick="toggleSolution(this)">Show Solution</button>
+                    <div class="solution">
+                        <h4>Solution:</h4>
+                        <p><strong>Step 1:</strong> COGS = Beginning Inventory + Purchases − Ending Inventory</p>
+                        <p>= ₹2,00,000 + ₹8,00,000 − ₹2,50,000 = ₹7,50,000</p>
+                        <p><strong>Step 2:</strong> Gross Profit = Sales Revenue − COGS = ₹15,00,000 − ₹7,50,000 = ₹7,50,000</p>
+                        <p><strong>Step 3:</strong> Gross Margin = (Gross Profit / Revenue) × 100 = (₹7,50,000 / ₹15,00,000) × 100 = 50%</p>
+                        <p class="answer"><strong>Answers: COGS = ₹7,50,000; Gross Profit = ₹7,50,000; Gross Margin = 50%</strong></p>
+                    </div>
+                </div>
+
+                <div class="numerical-card">
+                    <div class="question-header"><span class="question-number">N8</span><span class="difficulty-badge level-2">BITS</span></div>
+                    <p class="question-text">Show the accounting equation impact of each transaction:
+                    (a) Owner invests ₹4,00,000 cash
+                    (b) Buys inventory for ₹1,20,000 on credit
+                    (c) Sells inventory (cost ₹80,000) for ₹1,50,000 cash
+                    (d) Pays ₹60,000 of accounts payable</p>
+                    <button class="solve-btn" onclick="toggleSolution(this)">Show Solution</button>
+                    <div class="solution">
+                        <h4>Solution — Accounting Equation Impact:</h4>
+                        <table class="styled-table">
+                            <thead><tr><th>Transaction</th><th>Assets (₹)</th><th>=</th><th>Liabilities (₹)</th><th>+</th><th>Equity (₹)</th></tr></thead>
+                            <tbody>
+                                <tr><td>(a) Investment</td><td>+4,00,000 (Cash)</td><td>=</td><td>0</td><td>+</td><td>+4,00,000 (Capital)</td></tr>
+                                <tr><td>(b) Buy inventory on credit</td><td>+1,20,000 (Inventory)</td><td>=</td><td>+1,20,000 (A/P)</td><td>+</td><td>0</td></tr>
+                                <tr><td>(c) Sell inventory for cash</td><td>+1,50,000 (Cash), −80,000 (Inventory)</td><td>=</td><td>0</td><td>+</td><td>+70,000 (Retained Earnings via Revenue − COGS)</td></tr>
+                                <tr><td>(d) Pay accounts payable</td><td>−60,000 (Cash)</td><td>=</td><td>−60,000 (A/P)</td><td>+</td><td>0</td></tr>
+                                <tr><td><strong>Totals</strong></td><td><strong>5,30,000</strong></td><td><strong>=</strong></td><td><strong>60,000</strong></td><td><strong>+</strong></td><td><strong>4,70,000</strong></td></tr>
+                            </tbody>
+                        </table>
+                        <p>Verification: 5,30,000 = 60,000 + 4,70,000 ✓</p>
+                        <p class="answer"><strong>Final: Assets ₹5,30,000 = Liabilities ₹60,000 + Equity ₹4,70,000</strong></p>
+                    </div>
+                </div>
+
+                <div class="numerical-card">
+                    <div class="question-header"><span class="question-number">N9</span><span class="difficulty-badge level-2">BITS</span></div>
+                    <p class="question-text">A company has the following balances at year-end: Service Revenue ₹12,00,000, Rent Expense ₹1,80,000, Salaries Expense ₹4,20,000, Utilities Expense ₹60,000, Depreciation Expense ₹1,40,000, Interest Expense ₹30,000. Beginning Retained Earnings is ₹8,00,000. Dividends declared: ₹2,00,000. Prepare closing entries and calculate ending Retained Earnings.</p>
+                    <button class="solve-btn" onclick="toggleSolution(this)">Show Solution</button>
+                    <div class="solution">
+                        <h4>Solution:</h4>
+                        <p><strong>Step 1: Close Revenue to Income Summary</strong></p>
+                        <table class="styled-table"><thead><tr><th>Account</th><th>Dr (₹)</th><th>Cr (₹)</th></tr></thead>
+                        <tbody><tr><td>Service Revenue</td><td>12,00,000</td><td></td></tr><tr><td>Income Summary</td><td></td><td>12,00,000</td></tr></tbody></table>
+                        <p><strong>Step 2: Close Expenses to Income Summary</strong></p>
+                        <p>Total Expenses = 1,80,000 + 4,20,000 + 60,000 + 1,40,000 + 30,000 = ₹8,30,000</p>
+                        <table class="styled-table"><thead><tr><th>Account</th><th>Dr (₹)</th><th>Cr (₹)</th></tr></thead>
+                        <tbody><tr><td>Income Summary</td><td>8,30,000</td><td></td></tr><tr><td>Rent Expense</td><td></td><td>1,80,000</td></tr><tr><td>Salaries Expense</td><td></td><td>4,20,000</td></tr><tr><td>Utilities Expense</td><td></td><td>60,000</td></tr><tr><td>Depreciation Expense</td><td></td><td>1,40,000</td></tr><tr><td>Interest Expense</td><td></td><td>30,000</td></tr></tbody></table>
+                        <p><strong>Step 3: Close Income Summary to Retained Earnings</strong></p>
+                        <p>Net Income = ₹12,00,000 − ₹8,30,000 = ₹3,70,000</p>
+                        <table class="styled-table"><thead><tr><th>Account</th><th>Dr (₹)</th><th>Cr (₹)</th></tr></thead>
+                        <tbody><tr><td>Income Summary</td><td>3,70,000</td><td></td></tr><tr><td>Retained Earnings</td><td></td><td>3,70,000</td></tr></tbody></table>
+                        <p><strong>Step 4: Close Dividends</strong></p>
+                        <table class="styled-table"><thead><tr><th>Account</th><th>Dr (₹)</th><th>Cr (₹)</th></tr></thead>
+                        <tbody><tr><td>Retained Earnings</td><td>2,00,000</td><td></td></tr><tr><td>Dividends</td><td></td><td>2,00,000</td></tr></tbody></table>
+                        <p><strong>Ending Retained Earnings:</strong> ₹8,00,000 + ₹3,70,000 − ₹2,00,000 = ₹9,70,000</p>
+                        <p class="answer"><strong>Answer: Net Income = ₹3,70,000; Ending Retained Earnings = ₹9,70,000</strong></p>
+                    </div>
+                </div>
+
+                <div class="numerical-card">
+                    <div class="question-header"><span class="question-number">N10</span><span class="difficulty-badge level-2">BITS</span></div>
+                    <p class="question-text">A company uses FIFO for inventory. Purchases during the month: Jan 1: 100 units @ ₹50, Jan 10: 150 units @ ₹55, Jan 20: 200 units @ ₹60. Sales during month: 300 units sold. Calculate COGS and ending inventory under FIFO.</p>
+                    <button class="solve-btn" onclick="toggleSolution(this)">Show Solution</button>
+                    <div class="solution">
+                        <h4>Solution (FIFO — First In, First Out):</h4>
+                        <p>Total units available = 100 + 150 + 200 = 450 units</p>
+                        <p>Units sold = 300, Ending inventory = 450 − 300 = 150 units</p>
+                        <p><strong>COGS (first 300 units sold):</strong></p>
+                        <p>First 100 units @ ₹50 = ₹5,000</p>
+                        <p>Next 150 units @ ₹55 = ₹8,250</p>
+                        <p>Next 50 units @ ₹60 = ₹3,000</p>
+                        <p><strong>COGS = ₹5,000 + ₹8,250 + ₹3,000 = ₹16,250</strong></p>
+                        <p><strong>Ending Inventory (remaining 150 units):</strong></p>
+                        <p>150 units @ ₹60 = ₹9,000</p>
+                        <p>Verification: COGS + Ending Inventory = ₹16,250 + ₹9,000 = ₹25,250</p>
+                        <p>Total cost of goods available = (100×50) + (150×55) + (200×60) = 5,000 + 8,250 + 12,000 = ₹25,250 ✓</p>
+                        <p class="answer"><strong>Answer: COGS = ₹16,250; Ending Inventory = ₹9,000</strong></p>
+                    </div>
+                </div>
+
+                <div class="numerical-card">
+                    <div class="question-header"><span class="question-number">N11</span><span class="difficulty-badge level-4">CFA</span></div>
+                    <p class="question-text">Company A uses LIFO and reports inventory of $200,000 with a LIFO reserve of $45,000. Company B uses FIFO and reports inventory of $260,000. Both companies have the same COGS under FIFO of $800,000. Tax rate is 25%. Calculate: (a) Company A's FIFO-adjusted inventory, (b) Company A's FIFO-adjusted equity, (c) Which company has higher inventory turnover?</p>
+                    <button class="solve-btn" onclick="toggleSolution(this)">Show Solution</button>
+                    <div class="solution">
+                        <h4>Solution:</h4>
+                        <p><strong>(a) Company A's FIFO Inventory:</strong></p>
+                        <p>FIFO Inventory = LIFO Inventory + LIFO Reserve = $200,000 + $45,000 = $245,000</p>
+                        <p><strong>(b) Company A's FIFO-Adjusted Equity:</strong></p>
+                        <p>FIFO Equity = LIFO Equity + LIFO Reserve × (1 − Tax Rate)</p>
+                        <p>= LIFO Equity + $45,000 × (1 − 0.25) = LIFO Equity + $33,750</p>
+                        <p>(The after-tax adjustment is necessary because if inventory is higher by $45,000, income over time was higher by $45,000, but taxes would have taken 25%, so equity increases by only $33,750.)</p>
+                        <p><strong>(c) Inventory Turnover:</strong></p>
+                        <p>Company A (FIFO-adjusted): COGS/Inventory = $800,000 / $245,000 = 3.27x</p>
+                        <p>Company B: COGS/Inventory = $800,000 / $260,000 = 3.08x</p>
+                        <p>Company A has higher inventory turnover, suggesting more efficient inventory management.</p>
+                        <p class="answer"><strong>Answers: (a) $245,000 (b) LIFO Equity + $33,750 (c) Company A = 3.27x vs B = 3.08x</strong></p>
+                    </div>
+                </div>
+
+                <div class="numerical-card">
+                    <div class="question-header"><span class="question-number">N12</span><span class="difficulty-badge level-2">BITS</span></div>
+                    <p class="question-text">Record adjusting entries for the following at December 31:
+                    (a) Accrued salaries payable: ₹45,000 (employees worked last week of December, to be paid January 5)
+                    (b) Supplies on hand: ₹8,000 (Supplies account shows ₹32,000 — the rest were used)
+                    (c) Depreciation on furniture: ₹12,000 for the year
+                    (d) Unearned revenue earned: ₹60,000 of the ₹1,50,000 advance received was earned this period</p>
+                    <button class="solve-btn" onclick="toggleSolution(this)">Show Solution</button>
+                    <div class="solution">
+                        <h4>Solution:</h4>
+                        <p><strong>(a) Accrued Salaries:</strong></p>
+                        <table class="styled-table"><thead><tr><th>Account</th><th>Dr (₹)</th><th>Cr (₹)</th></tr></thead>
+                        <tbody><tr><td>Salaries Expense</td><td>45,000</td><td></td></tr><tr><td>Salaries Payable</td><td></td><td>45,000</td></tr></tbody></table>
+                        <p><strong>(b) Supplies Used:</strong></p>
+                        <p>Supplies Expense = ₹32,000 − ₹8,000 = ₹24,000</p>
+                        <table class="styled-table"><thead><tr><th>Account</th><th>Dr (₹)</th><th>Cr (₹)</th></tr></thead>
+                        <tbody><tr><td>Supplies Expense</td><td>24,000</td><td></td></tr><tr><td>Supplies</td><td></td><td>24,000</td></tr></tbody></table>
+                        <p><strong>(c) Depreciation:</strong></p>
+                        <table class="styled-table"><thead><tr><th>Account</th><th>Dr (₹)</th><th>Cr (₹)</th></tr></thead>
+                        <tbody><tr><td>Depreciation Expense</td><td>12,000</td><td></td></tr><tr><td>Accumulated Depreciation — Furniture</td><td></td><td>12,000</td></tr></tbody></table>
+                        <p><strong>(d) Unearned Revenue Earned:</strong></p>
+                        <table class="styled-table"><thead><tr><th>Account</th><th>Dr (₹)</th><th>Cr (₹)</th></tr></thead>
+                        <tbody><tr><td>Unearned Revenue</td><td>60,000</td><td></td></tr><tr><td>Service Revenue</td><td></td><td>60,000</td></tr></tbody></table>
+                        <p class="answer"><strong>All four adjusting entries ensure the financial statements reflect the correct accrual-basis amounts for the period.</strong></p>
+                    </div>
+                </div>
+
+                <div class="numerical-card">
+                    <div class="question-header"><span class="question-number">N13</span><span class="difficulty-badge level-2">BITS</span></div>
+                    <p class="question-text">Company X has total revenue of ₹25,00,000, COGS of ₹14,00,000, operating expenses of ₹5,00,000, interest expense of ₹1,00,000, and tax rate of 30%. Calculate: (a) Gross Profit, (b) Operating Income (EBIT), (c) EBT, (d) Net Income, (e) Gross margin, (f) Net margin.</p>
+                    <button class="solve-btn" onclick="toggleSolution(this)">Show Solution</button>
+                    <div class="solution">
+                        <h4>Solution:</h4>
+                        <p><strong>(a) Gross Profit</strong> = Revenue − COGS = ₹25,00,000 − ₹14,00,000 = ₹11,00,000</p>
+                        <p><strong>(b) Operating Income (EBIT)</strong> = Gross Profit − Operating Expenses = ₹11,00,000 − ₹5,00,000 = ₹6,00,000</p>
+                        <p><strong>(c) EBT</strong> = EBIT − Interest Expense = ₹6,00,000 − ₹1,00,000 = ₹5,00,000</p>
+                        <p><strong>(d) Net Income</strong> = EBT − Tax = ₹5,00,000 − (30% × ₹5,00,000) = ₹5,00,000 − ₹1,50,000 = ₹3,50,000</p>
+                        <p><strong>(e) Gross Margin</strong> = ₹11,00,000 / ₹25,00,000 = 44%</p>
+                        <p><strong>(f) Net Margin</strong> = ₹3,50,000 / ₹25,00,000 = 14%</p>
+                        <p class="answer"><strong>Answers: GP = ₹11L, EBIT = ₹6L, EBT = ₹5L, NI = ₹3.5L, Gross Margin = 44%, Net Margin = 14%</strong></p>
+                    </div>
+                </div>
+
+                <div class="numerical-card">
+                    <div class="question-header"><span class="question-number">N14</span><span class="difficulty-badge level-4">CFA</span></div>
+                    <p class="question-text">Under ASC 606, a software company signs a 3-year contract for $360,000. The contract includes: (a) Software license (standalone price: $200,000), (b) 3 years of maintenance ($120,000 standalone), (c) Implementation services ($80,000 standalone). The license transfers at contract inception; maintenance and implementation are delivered over time. Determine the revenue to recognize in Year 1.</p>
+                    <button class="solve-btn" onclick="toggleSolution(this)">Show Solution</button>
+                    <div class="solution">
+                        <h4>Solution (ASC 606 Five-Step Model):</h4>
+                        <p><strong>Step 1-2:</strong> Contract exists with 3 performance obligations identified.</p>
+                        <p><strong>Step 3:</strong> Transaction price = $360,000</p>
+                        <p><strong>Step 4: Allocate based on standalone selling prices:</strong></p>
+                        <p>Total standalone = $200,000 + $120,000 + $80,000 = $400,000</p>
+                        <p>License allocation = ($200,000/$400,000) × $360,000 = $180,000</p>
+                        <p>Maintenance allocation = ($120,000/$400,000) × $360,000 = $108,000</p>
+                        <p>Implementation allocation = ($80,000/$400,000) × $360,000 = $72,000</p>
+                        <p><strong>Step 5: Recognize as obligations are satisfied:</strong></p>
+                        <p>Year 1 Revenue:</p>
+                        <ul>
+                            <li>License: $180,000 (point-in-time, at inception)</li>
+                            <li>Maintenance: $108,000 ÷ 3 years = $36,000</li>
+                            <li>Implementation: $72,000 (assume completed in Year 1)</li>
+                        </ul>
+                        <p><strong>Year 1 Total = $180,000 + $36,000 + $72,000 = $288,000</strong></p>
+                        <p class="answer"><strong>Answer: Year 1 Revenue = $288,000</strong></p>
+                    </div>
+                </div>
+
+                <div class="numerical-card">
+                    <div class="question-header"><span class="question-number">N15</span><span class="difficulty-badge level-2">BITS</span></div>
+                    <p class="question-text">Inventory costing: 100 units purchased at ₹10, then 200 at ₹12, then 150 at ₹15. 280 units sold. Calculate COGS under (a) FIFO, (b) Weighted Average.</p>
+                    <button class="solve-btn" onclick="toggleSolution(this)">Show Solution</button>
+                    <div class="solution">
+                        <h4>Solution:</h4>
+                        <p>Total units = 100 + 200 + 150 = 450. Sold = 280. Remaining = 170.</p>
+                        <p><strong>(a) FIFO:</strong></p>
+                        <p>COGS = (100 × ₹10) + (180 × ₹12) = ₹1,000 + ₹2,160 = ₹3,160</p>
+                        <p>Ending Inventory = (20 × ₹12) + (150 × ₹15) = ₹240 + ₹2,250 = ₹2,490</p>
+                        <p><strong>(b) Weighted Average:</strong></p>
+                        <p>Total Cost = (100×10) + (200×12) + (150×15) = 1,000 + 2,400 + 2,250 = ₹5,650</p>
+                        <p>Weighted Average Cost = ₹5,650 / 450 = ₹12.556 per unit</p>
+                        <p>COGS = 280 × ₹12.556 = ₹3,515.56 ≈ ₹3,516</p>
+                        <p>Ending Inventory = 170 × ₹12.556 = ₹2,134.44 ≈ ₹2,134</p>
+                        <p class="answer"><strong>Answers: FIFO COGS = ₹3,160; Weighted Avg COGS = ₹3,516</strong></p>
+                    </div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem; color: var(--accent-primary, #7c5cff);">Section 5: Case Studies</h3>
+
+                <div class="case-study-card">
+                    <h3 class="case-title">Amazon — Revenue Recognition in E-Commerce</h3>
+                    <div class="case-content">
+                        <p>Amazon sells products as both a first-party retailer (1P) and a third-party marketplace (3P). In 1P sales, Amazon buys inventory and sells it directly; in 3P, independent sellers list on Amazon's platform and Amazon earns a commission. Amazon also sells AWS cloud services on subscription and usage-based models, sells advertising, and offers Prime memberships (bundling shipping, video, music, and other benefits into a single annual fee).</p>
+                        <p>In FY2022, Amazon's revenue breakdown included approximately $220B in 1P sales, $117B in 3P seller services, $80B in AWS, $38B in advertising, and $35B in subscriptions (Prime).</p>
+                        <h4>Questions:</h4>
+                        <ol>
+                            <li>Should Amazon recognize 3P marketplace revenue at gross (full sale price) or net (commission only)? What factors determine this under ASC 606?</li>
+                            <li>How should a 1-year Prime membership revenue of $139 be recognized? Should it be recognized upfront or over 12 months?</li>
+                            <li>An AWS customer signs a 3-year, $3 million contract with declining usage. How should revenue be recognized?</li>
+                        </ol>
+                        <button class="solve-btn" onclick="toggleSolution(this)">Show Analysis</button>
+                        <div class="solution">
+                            <p><strong>1. Gross vs Net Revenue (3P):</strong> Under ASC 606, the principal/agent analysis determines gross vs net. Amazon is an AGENT for 3P sales because: (a) the seller controls the inventory and sets prices, (b) Amazon does not take inventory risk, (c) Amazon's performance obligation is facilitating the transaction. Therefore, Amazon correctly recognizes only its commission (typically 8-15% of sale price) as revenue — not the full sale amount. This is why "Third-party seller services" revenue is reported separately from "Online stores" revenue.</p>
+                            <p><strong>2. Prime Membership:</strong> Prime bundles multiple distinct services (shipping, video, music). Under ASC 606, Amazon allocates the $139 across performance obligations based on standalone selling prices and recognizes revenue ratably over the 12-month membership period. This creates deferred/unearned revenue on the balance sheet. Amazon's deferred revenue balance was approximately $13.2 billion at year-end 2022, largely driven by Prime and AWS prepayments.</p>
+                            <p><strong>3. AWS Contract:</strong> The 3-year AWS contract has variable consideration based on actual usage. Revenue should be recognized as services are consumed (over time), not upfront. If the contract has a minimum commitment, that minimum is recognized ratably; usage above the minimum is recognized as it occurs.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="case-study-card">
+                    <h3 class="case-title">Reliance Industries — Jio's Accounting Journey</h3>
+                    <div class="case-content">
+                        <p>Reliance Jio launched in September 2016 with a disruptive strategy: free voice calls and virtually free data for the first six months. This "Jio Welcome Offer" attracted 100 million subscribers in just 170 days. Reliance invested over ₹1.5 lakh crore building the network before earning a single rupee of revenue. By FY2023, Jio had 450+ million subscribers and ARPU of approximately ₹180/month.</p>
+                        <h4>Questions:</h4>
+                        <ol>
+                            <li>How would Reliance account for the massive infrastructure investment during the pre-launch period (2010-2016)? Would all spending be expensed immediately?</li>
+                            <li>During the free offer period (Sept 2016 - March 2017), how should Jio recognize revenue, if any?</li>
+                            <li>How does the matching principle apply to Jio's spectrum costs, which were paid upfront for 20-year licenses?</li>
+                        </ol>
+                        <button class="solve-btn" onclick="toggleSolution(this)">Show Analysis</button>
+                        <div class="solution">
+                            <p><strong>1. Infrastructure Investment:</strong> The ₹1.5 lakh crore+ investment was primarily CAPITALIZED, not expensed. Telecom towers, fiber optic cables, and equipment are long-lived assets recorded as PP&E on the balance sheet. They are depreciated over their useful lives (typically 15-25 years for towers, 10-15 years for equipment). Only pre-operating expenses that don't create future economic benefits (like certain promotional costs) would be expensed. This capitalization is why Reliance's consolidated balance sheet showed massive asset growth during this period.</p>
+                            <p><strong>2. Free Offer Period:</strong> During the free offer, Jio had zero subscriber revenue — the services were promotional. Customer acquisition costs (SIM cards, marketing, free data costs) were largely expensed as incurred. However, any prepaid plans purchased (even at ₹1) would be recognized as revenue when the service was consumed. The key accounting challenge was determining when to start recognizing revenue after the free period ended — Jio transitioned to paid plans in April 2017.</p>
+                            <p><strong>3. Spectrum Amortization:</strong> Jio acquired spectrum licenses worth tens of thousands of crores. Under the matching principle, these are intangible assets amortized over the license period (typically 20 years). So a ₹10,000 crore spectrum purchase would be amortized at ₹500 crore per year, matching the cost to the periods in which the spectrum generates revenue. This is a perfect example of "systematic allocation" under the matching principle.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="case-study-card">
+                    <h3 class="case-title">Enron — Anatomy of the Biggest Corporate Fraud</h3>
+                    <div class="case-content">
+                        <p>In late 2001, Enron — then the 7th largest US company by revenue — collapsed in what became the most infamous accounting fraud in history. The company had used SPEs, mark-to-market manipulation, and related-party transactions to hide billions in debt and fabricate earnings. Arthur Andersen, the auditor, was complicit. The result: $63.4 billion bankruptcy, 20,000 jobs lost, $2 billion in pension money vaporized, and criminal convictions for top executives.</p>
+                        <h4>Questions:</h4>
+                        <ol>
+                            <li>Explain how Enron's SPEs violated the consolidation rules under GAAP. What specific accounting principle was violated?</li>
+                            <li>How did mark-to-market accounting, a legitimate technique, become a tool for fraud at Enron?</li>
+                            <li>What specific provisions of the Sarbanes-Oxley Act (SOX) would have prevented or detected Enron's fraud if they had been in place earlier?</li>
+                        </ol>
+                        <button class="solve-btn" onclick="toggleSolution(this)">Show Analysis</button>
+                        <div class="solution">
+                            <p><strong>1. SPE Consolidation Violations:</strong> Under GAAP, an SPE should be consolidated into the parent's financial statements if the parent bears the majority of the economic risk. Enron structured its SPEs with just 3% outside equity (the minimum threshold at the time), but Enron guaranteed the SPEs' debts, effectively bearing all risk. This violated the substance-over-form principle — the economic substance was that these were Enron's liabilities, even if the legal form suggested independence. Enron transferred toxic assets (like failing power plants in India) to SPEs, removing losses from its income statement. When the SPEs' values collapsed, Enron was on the hook but hadn't disclosed this exposure.</p>
+                            <p><strong>2. Mark-to-Market Abuse:</strong> Mark-to-market (fair value) accounting requires assets to be valued at their current market price. For Enron's energy trading contracts, this was legitimate. However, Enron applied it to long-term contracts where no liquid market existed — the "fair value" was based entirely on Enron's own projections. For a 20-year gas supply contract, Enron would estimate the entire discounted profit and record it as revenue on Day 1. These projections were systematically overly optimistic, and when reality didn't match, Enron used new SPE transactions to defer the recognition of losses. The principle of verifiability was utterly abandoned.</p>
+                            <p><strong>3. SOX Provisions:</strong> (a) Section 302 — CEO/CFO must personally certify accuracy of financial statements (criminal penalties for false certification). Skilling and Lay would have faced immediate criminal exposure. (b) Section 404 — Requires annual assessment of internal controls. Enron's internal controls were deliberately weakened; this requirement would have exposed the weakness. (c) PCAOB creation — Independent oversight of auditors would have scrutinized Arthur Andersen's dual role as auditor and consultant. (d) Section 201 — Prohibits auditors from providing most consulting services to audit clients, directly addressing the Andersen conflict of interest.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="case-study-card">
+                    <h3 class="case-title">Satyam Computer Services — India's Corporate Governance Wake-Up Call</h3>
+                    <div class="case-content">
+                        <p>On January 7, 2009, Ramalinga Raju, Chairman of Satyam Computer Services (India's 4th largest IT firm), sent a letter to the Board confessing to years of systematic fraud. He admitted inflating cash balances by ₹5,040 crore, creating fictitious fixed deposits of ₹376 crore, inflating revenues and margins, and paying salaries to ~13,000 ghost employees. The confession came after a failed attempt to use Satyam's inflated cash to acquire two family-owned companies (Maytas Properties and Maytas Infra) — a deal that was rejected by outraged shareholders, triggering the unraveling.</p>
+                        <h4>Questions:</h4>
+                        <ol>
+                            <li>How could PricewaterhouseCoopers (the auditor) have failed to detect ₹5,040 crore in non-existent cash? What audit procedures should have caught this?</li>
+                            <li>What corporate governance failures enabled this fraud to continue for nearly 7 years?</li>
+                            <li>How does the Satyam case illustrate the importance of the conservatism principle and independent verification?</li>
+                        </ol>
+                        <button class="solve-btn" onclick="toggleSolution(this)">Show Analysis</button>
+                        <div class="solution">
+                            <p><strong>1. Audit Failures:</strong> Bank confirmations are a standard audit procedure — the auditor sends independent requests directly to banks to confirm account balances. In Satyam's case, it appears that (a) confirmations were either not sent to all banks or were intercepted/forged, (b) PwC relied excessively on management representations rather than independent verification, (c) the sheer scale of fictitious balances (~₹5,040 crore) should have triggered enhanced scrutiny, but it didn't. The bank confirmation process was the single most critical failure — a direct, independent confirmation from HDFC Bank or ICICI Bank would have immediately revealed that the stated balances didn't exist. This case became a textbook example of why "trust but verify" is the auditor's creed.</p>
+                            <p><strong>2. Governance Failures:</strong> (a) Concentrated control — Raju and his family controlled the Board, which lacked truly independent directors willing to challenge management. (b) The audit committee was ineffective — it approved financial statements without rigorous questioning. (c) The statutory auditor (PwC) was too close to management. (d) SEBI's oversight was insufficient to detect the growing discrepancy between Satyam's reported cash and its actual market behavior (a company with ₹5,000 crore in cash shouldn't have been seeking acquisition financing). (e) Whistleblower mechanisms were absent or ineffective.</p>
+                            <p><strong>3. Conservatism and Verification:</strong> The conservatism principle was completely ignored — instead of understating assets when uncertain, Satyam massively overstated them. If auditors had applied professional skepticism (a form of conservatism in practice) and independently verified all significant asset claims, the fraud would have been detected years earlier. The case demonstrates that accounting principles are only as good as their enforcement through independent, rigorous auditing.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="case-study-card">
+                    <h3 class="case-title">TechStartup Inc. — A Startup's First Year Accounting Decisions</h3>
+                    <div class="case-content">
+                        <p>Three BITS Pilani graduates founded TechStartup Inc. in April 2024 with ₹30,00,000 in combined savings. They built an AI-based SaaS product. By March 2025 (year-end), the company had: 50 paying customers on annual subscriptions (₹1,20,000/year each, all subscriptions started October 1), developed proprietary software (spending ₹8,00,000 on development — ₹3,00,000 before technical feasibility was established and ₹5,00,000 after), bought laptops for ₹4,50,000 (3-year life, no salvage), hired 5 employees at ₹50,000/month each (December salaries unpaid at year-end), and received a ₹5,00,000 government grant for R&D.</p>
+                        <h4>Questions:</h4>
+                        <ol>
+                            <li>How much subscription revenue should TechStartup recognize for the year ending March 2025?</li>
+                            <li>How should the ₹8,00,000 software development cost be treated under (a) GAAP and (b) IFRS?</li>
+                            <li>Prepare a simplified income statement for the year.</li>
+                        </ol>
+                        <button class="solve-btn" onclick="toggleSolution(this)">Show Analysis</button>
+                        <div class="solution">
+                            <p><strong>1. Subscription Revenue:</strong></p>
+                            <p>50 customers × ₹1,20,000/year = ₹60,00,000 total annual subscription value</p>
+                            <p>Subscriptions started October 1 and the year ends March 31 — that's 6 months (Oct-Mar).</p>
+                            <p>Revenue recognized = ₹60,00,000 × (6/12) = ₹30,00,000</p>
+                            <p>Deferred Revenue (liability) = ₹60,00,000 × (6/12) = ₹30,00,000 (for Apr-Sep, to be earned next year)</p>
+
+                            <p><strong>2. Software Development Costs:</strong></p>
+                            <p><strong>(a) Under US GAAP:</strong> The ₹3,00,000 spent before technical feasibility = EXPENSED as R&D. The ₹5,00,000 spent after technical feasibility = Can be CAPITALIZED as an intangible asset (per ASC 985-20 for software to be sold, or ASC 350-40 for internal-use software). Amortized over useful life.</p>
+                            <p><strong>(b) Under IFRS (IAS 38):</strong> Research phase (₹3,00,000) = EXPENSED. Development phase (₹5,00,000) = CAPITALIZED if criteria are met (technical feasibility, intent to complete, ability to use/sell, probable future economic benefits, resources available, ability to measure cost). Given the product has paying customers, these criteria are likely met.</p>
+
+                            <p><strong>3. Simplified Income Statement (Apr 2024 - Mar 2025):</strong></p>
+                            <table class="styled-table">
+                                <tbody>
+                                    <tr><td>Subscription Revenue</td><td>₹30,00,000</td></tr>
+                                    <tr><td>R&D Expense (pre-feasibility)</td><td>(₹3,00,000)</td></tr>
+                                    <tr><td>Salary Expense (5 × ₹50,000 × 12)</td><td>(₹30,00,000)</td></tr>
+                                    <tr><td>Depreciation (₹4,50,000 / 3 years)</td><td>(₹1,50,000)</td></tr>
+                                    <tr><td>Government Grant Income</td><td>₹5,00,000</td></tr>
+                                    <tr><td><strong>Net Income (Loss)</strong></td><td><strong>₹50,000</strong></td></tr>
+                                </tbody>
+                            </table>
+                            <p>Note: Under GAAP, if ₹5,00,000 development costs are capitalized, they're amortized (not expensed here), improving the income statement. Accrued salaries payable for December = 5 × ₹50,000 = ₹2,50,000 (current liability).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 style="margin: 2rem 0 1rem; color: var(--accent-primary, #7c5cff);">Section 6: Interview Questions</h3>
+
+                <div class="case-study-card">
+                    <h3 class="case-title">Interview Question 1: Walk me through the three financial statements.</h3>
+                    <div class="case-content">
+                        <button class="solve-btn" onclick="toggleSolution(this)">Show Model Answer</button>
+                        <div class="solution">
+                            <p><strong>Model Answer:</strong> The three financial statements are the Income Statement, Balance Sheet, and Cash Flow Statement, and they are deeply interconnected.</p>
+                            <p>The <strong>Income Statement</strong> measures profitability over a period — it starts with Revenue, subtracts COGS to get Gross Profit, subtracts operating expenses to get Operating Income, subtracts interest and taxes to arrive at Net Income. It tells you how efficiently the company generated profit from its operations.</p>
+                            <p>The <strong>Balance Sheet</strong> is a snapshot at a point in time showing what the company owns (Assets), what it owes (Liabilities), and what belongs to shareholders (Equity). It must always balance: Assets = Liabilities + Equity. Net Income from the Income Statement flows into Retained Earnings on the Balance Sheet.</p>
+                            <p>The <strong>Cash Flow Statement</strong> reconciles Net Income to actual cash generated. It has three sections: Operating (day-to-day cash), Investing (buying/selling assets), and Financing (debt and equity transactions). The ending cash balance ties to the Cash line on the Balance Sheet.</p>
+                            <p>The connection: Net Income from the Income Statement flows to Retained Earnings on the Balance Sheet and is the starting point of the Cash Flow Statement (indirect method).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="case-study-card">
+                    <h3 class="case-title">Interview Question 2: What is the difference between accrual and cash accounting? Why does GAAP require accrual?</h3>
+                    <div class="case-content">
+                        <button class="solve-btn" onclick="toggleSolution(this)">Show Model Answer</button>
+                        <div class="solution">
+                            <p><strong>Model Answer:</strong> Cash accounting records revenue when cash is received and expenses when cash is paid. Accrual accounting records revenue when earned and expenses when incurred, regardless of cash timing.</p>
+                            <p>GAAP requires accrual because it provides a more accurate picture of economic reality. Consider a company that delivers $1 million in consulting services in December but doesn't receive payment until February. Under cash accounting, December revenue is zero and February shows $1M — this misrepresents both periods. Under accrual, December correctly shows $1M revenue (with an accounts receivable asset), accurately reflecting the work performed.</p>
+                            <p>Accrual accounting, combined with the matching principle, ensures expenses are matched to the periods when they helped generate revenue, giving stakeholders a reliable measure of true profitability.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="case-study-card">
+                    <h3 class="case-title">Interview Question 3: If you could only look at one financial statement to evaluate a company, which would you choose and why?</h3>
+                    <div class="case-content">
+                        <button class="solve-btn" onclick="toggleSolution(this)">Show Model Answer</button>
+                        <div class="solution">
+                            <p><strong>Model Answer:</strong> I would choose the <strong>Cash Flow Statement</strong>. While the Income Statement shows profitability and the Balance Sheet shows financial position, the Cash Flow Statement reveals the actual cash-generating ability of the business, which is ultimately what determines a company's survival and value.</p>
+                            <p>The Cash Flow Statement is harder to manipulate than the Income Statement because it deals with actual cash movements rather than accounting estimates. A company can show positive net income while bleeding cash (through aggressive revenue recognition, capitalizing expenses, or deteriorating working capital). The Cash Flow Statement exposes these discrepancies.</p>
+                            <p>Specifically, Operating Cash Flow tells me whether the core business generates real cash. Free Cash Flow (Operating CF − CapEx) tells me how much cash is available after maintaining the business. A company with consistently strong free cash flow can pay dividends, reduce debt, make acquisitions, and weather downturns — it has real financial flexibility.</p>
+                            <p>That said, no single statement tells the complete story, which is why we analyze all three together.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="case-study-card">
+                    <h3 class="case-title">Interview Question 4: Explain how depreciation affects the three financial statements.</h3>
+                    <div class="case-content">
+                        <button class="solve-btn" onclick="toggleSolution(this)">Show Model Answer</button>
+                        <div class="solution">
+                            <p><strong>Model Answer:</strong> Depreciation has a cascading effect across all three statements:</p>
+                            <p><strong>Income Statement:</strong> Depreciation is an operating expense that reduces Operating Income and Net Income. If depreciation is ₹10 lakhs and the tax rate is 30%, Net Income decreases by ₹10L × (1 - 0.30) = ₹7 lakhs.</p>
+                            <p><strong>Balance Sheet:</strong> On the asset side, Accumulated Depreciation increases by ₹10 lakhs, reducing the net book value of PP&E. On the equity side, Retained Earnings decreases by ₹7 lakhs (the after-tax impact on Net Income). If there's a tax benefit, the deferred tax liability may also be affected.</p>
+                            <p><strong>Cash Flow Statement:</strong> Here's the key insight — depreciation is a <strong>non-cash expense</strong>. It reduced Net Income but no cash actually left the building. Therefore, on the Cash Flow Statement (indirect method), depreciation is <strong>added back</strong> to Net Income in the Operating Activities section. The net cash impact of depreciation is actually positive — it provides a tax shield of ₹10L × 30% = ₹3 lakhs (reduced cash taxes paid).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="case-study-card">
+                    <h3 class="case-title">Interview Question 5: A company has positive net income but negative operating cash flow. Is this a red flag?</h3>
+                    <div class="case-content">
+                        <button class="solve-btn" onclick="toggleSolution(this)">Show Model Answer</button>
+                        <div class="solution">
+                            <p><strong>Model Answer:</strong> Yes, this is generally a significant red flag that warrants deeper investigation. It means the company is reporting accounting profits but not converting them into real cash — which could indicate several issues:</p>
+                            <p><strong>Possible benign explanations:</strong> (1) Rapid growth — a fast-growing company might have increasing receivables and inventory that consume cash faster than profits are generated. This is temporary and healthy if the growth is real. (2) Seasonal timing — a company closing its books during a cash-heavy investment period might show temporary negative OCF.</p>
+                            <p><strong>Possible red flags:</strong> (1) Aggressive revenue recognition — recording revenue before cash collection is assured (channel stuffing, bill-and-hold arrangements). (2) Capitalizing expenses — items that should be expensed on the income statement are instead capitalized on the balance sheet, inflating income but not affecting cash. (3) Deteriorating collections — customers aren't paying, suggesting the revenue may not be real or customers are in distress. (4) Inventory buildup — the company is producing more than it can sell.</p>
+                            <p>The key metric to watch is the ratio of Operating Cash Flow to Net Income. A ratio consistently below 1.0 (and especially below 0) over multiple periods is a serious warning sign. This divergence was a pre-cursor to the Enron collapse and is one of the first things forensic accountants and short sellers examine.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>FinanceMaster — Financial Management Course</p>
+        <p>Built for mastery, not memorization.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

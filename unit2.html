@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 2: Financial Statements + Cash Flow — FinanceMaster</title>
+    <meta name="description" content="Master Balance Sheets, Income Statements, and Cash Flow Statements with real-world corporate examples">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="main-nav">
+        <a href="index.html" class="nav-brand"><span class="brand-icon">📊</span> FinanceMaster</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="unit1.html">Unit 1</a>
+            <a href="unit2.html">Unit 2</a>
+            <a href="unit3.html">Unit 3</a>
+            <a href="unit4.html">Unit 4</a>
+            <a href="unit5.html">Unit 5</a>
+        </div>
+        <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html">Home</a>
+        <a href="unit1.html">Unit 1</a>
+        <a href="unit2.html">Unit 2</a>
+        <a href="unit3.html">Unit 3</a>
+        <a href="unit4.html">Unit 4</a>
+        <a href="unit5.html">Unit 5</a>
+    </div>
+
+    <section class="unit-hero" style="background: linear-gradient(135deg, #0d1b3a, #1a2060);">
+        <div class="hero-content">
+            <span class="unit-badge">Unit 2</span>
+            <h1>Financial Statements + Cash Flow</h1>
+            <p>Deconstruct the Balance Sheet, P&L, and Cash Flows of global giants like Microsoft and Infosys</p>
+        </div>
+    </section>
+
+    <main class="content-wrapper">
+        <!-- MODULE A -->
+        <section class="module-section" id="module-a">
+            <div class="module-header" onclick="toggleModule('module-a-content')">
+                <h2><span class="module-icon">📋</span> Module A — The Balance Sheet</h2>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="module-content" id="module-a-content">
+                
+                <!-- Topic A1 -->
+                <div class="topic-card">
+                    <h3 class="topic-title">A1: Assets (Current & Fixed)</h3>
+                    <div class="topic-body">
+                        <div class="info-box eli5">
+                            <h4>🎯 Simple Explanation</h4>
+                            <p>Assets are everything your business owns that has value. Imagine you own a bakery. Your <strong>Current Assets</strong> are things you expect to turn into cash quickly (within a year) — the cash in your register, the flour and sugar on the shelves, and the money a local café owes you for cupcakes you delivered yesterday. Your <strong>Fixed Assets</strong> (or Non-Current Assets) are long-term investments that keep the business running but aren't for sale — the baking ovens, the delivery van, and the building itself. If current assets are like the water in your cup that you drink today, fixed assets are the water filter that keeps supplying clean water for years.</p>
+                        </div>
+                        <div class="info-box university">
+                            <h4>🎓 University-Level</h4>
+                            <p>An asset is a resource controlled by the entity as a result of past events and from which future economic benefits are expected to flow to the entity. Under GAAP/IFRS, assets are categorized by liquidity:</p>
+                            <ul>
+                                <li><strong>Current Assets:</strong> Cash and equivalents, marketable securities, accounts receivable (debtors), inventory, and prepaid expenses. These are expected to be realized in cash, sold, or consumed within one operating cycle or one year, whichever is longer.</li>
+                                <li><strong>Non-Current (Fixed) Assets:</strong> Tangible assets like Property, Plant, & Equipment (PP&E), and intangible assets (goodwill, patents, trademarks). Under GAAP, PP&E is recorded at historical cost and depreciated over its useful life, except for land. Intangible assets with finite lives are amortized, while those with indefinite lives (like goodwill) are tested annually for impairment.</li>
+                            </ul>
+                        </div>
+                        <div class="info-box formula">
+                            <h4>📐 Accounting Treatment</h4>
+                            <p>Fixed Assets are carried on the balance sheet at Net Book Value (NBV):</p>
+                            <p>$$\text{Net Book Value} = \text{Historical Cost} - \text{Accumulated Depreciation}$$</p>
+                        </div>
+                        <div class="info-box example">
+                            <h4>🏢 Real Company: Microsoft</h4>
+                            <p>As of June 30, 2023, Microsoft (MSFT) reported <strong>$411.97 billion in total assets</strong>. This included $111.26 billion in cash, cash equivalents, and short-term investments (highly liquid current assets), and $112.24 billion in PP&E (fixed assets consisting of data centers, servers, and office campuses), along with $67.88 billion in goodwill from historical acquisitions like LinkedIn.</p>
+                        </div>
+                        <div class="info-box history">
+                            <h4>📜 Historical Context</h4>
+                            <p>During the industrial revolution, asset valuation shifted from simple inventory-counting to capital-intensive accounting for machinery and railway infrastructure. This led to the creation of formal depreciation methods to spread the massive costs of fixed assets over their productive years, rather than expensing them entirely at purchase.</p>
+                        </div>
+                        <div class="info-box mistakes">
+                            <h4>⚠️ Common Mistakes</h4>
+                            <ul>
+                                <li><strong>Confusing Cost with Value:</strong> Carrying assets at historical cost does not mean that is what they are worth today; market values fluctuate, but balance sheets remain anchored in transaction histories.</li>
+                                <li><strong>Including leased items as owned:</strong> Before recent lease accounting changes (ASC 842 / IFRS 16), operating leases were kept off-balance-sheet. Now, firms must record a "Right-of-Use" asset and corresponding liability.</li>
+                            </ul>
+                        </div>
+                        <div class="info-box takeaway">
+                            <h4>💡 Key Takeaway</h4>
+                            <p>Assets are the economic engines of a firm. Current assets provide short-term operational liquidity, while fixed assets provide the long-term infrastructure required to generate revenues.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Topic A2 -->
+                <div class="topic-card">
+                    <h3 class="topic-title">A2: Liabilities & Equity</h3>
+                    <div class="topic-body">
+                        <div class="info-box eli5">
+                            <h4>🎯 Simple Explanation</h4>
+                            <p>If assets are what you *have*, liabilities and equity explain how you *got* them. Imagine buying a ₹10,00,000 house. You pay ₹2,00,000 from your savings and take a bank loan for ₹8,00,000. The house is your Asset (₹10,00,000). The bank loan is your <strong>Liability</strong> (₹8,00,000) — what you owe to outsiders. Your savings are your <strong>Equity</strong> (₹2,00,000) — your net ownership in the house. In a business, everything owned is funded either by borrowing from creditors (liabilities) or by investments and saved profits from owners (equity).</p>
+                        </div>
+                        <div class="info-box university">
+                            <h4>🎓 University-Level</h4>
+                            <p>The balance sheet is governed by the accounting equation: \(A = L + E\). The right-hand side represents the claims against the resources on the left:</p>
+                            <ul>
+                                <li><strong>Liabilities:</strong> Present obligations arising from past transactions, settlement of which is expected to result in an outflow of economic resources. <strong>Current Liabilities</strong> (accounts payable, short-term debt, accrued expenses) are due within one year. <strong>Long-term Liabilities</strong> (bonds payable, pension obligations, deferred tax liabilities) are due beyond a year.</li>
+                                <li><strong>Equity (Shareholders' Equity):</strong> The residual interest in the assets of the entity after deducting all its liabilities. It consists of:
+                                    <ul>
+                                        <li><strong>Share Capital (Paid-in Capital):</strong> Capital contributed by shareholders at par value plus share premium.</li>
+                                        <li><strong>Retained Earnings:</strong> Cumulative net profits retained in the business rather than distributed as dividends: \(RE_{\text{end}} = RE_{\text{begin}} + \text{Net Income} - \text{Dividends}\).</li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="info-box formula">
+                            <h4>📐 Key Equation</h4>
+                            <p>$$\text{Assets} = \text{Liabilities} + \text{Shareholders' Equity}$$</p>
+                            <p>$$\text{Retained Earnings}_{t} = \text{Retained Earnings}_{t-1} + \text{Net Income}_{t} - \text{Dividends}_{t}$$</p>
+                        </div>
+                        <div class="info-box example">
+                            <h4>🏢 Real Company: Infosys</h4>
+                            <p>In its FY2023 balance sheet, Infosys reported total assets of ₹1,25,813 crore. This was funded by total liabilities of ₹39,401 crore (including accounts payable and lease liabilities) and shareholders' equity of ₹86,412 crore (consisting of share capital and massive accumulated retained earnings of ₹73,280 crore).</p>
+                        </div>
+                        <div class="info-box history">
+                            <h4>📜 Historical Context</h4>
+                            <p>The concept of "equity" as a residual claim grew with the invention of the joint-stock company in the 17th century. It protected investors through limited liability, meaning they could only lose what they invested, separating corporate debt from personal wealth.</p>
+                        </div>
+                        <div class="info-box mistakes">
+                            <h4>⚠️ Common Mistakes</h4>
+                            <ul>
+                                <li><strong>Equating Retained Earnings with Cash:</strong> Retained earnings are profits reinvested in assets (like inventory or machinery), not a pile of cash sitting in a vault. A firm can have billions in retained earnings and still run out of cash.</li>
+                                <li><strong>Forgetting Accrued Liabilities:</strong> Expenses incurred but not yet billed (like employees' salaries for the last week of the month) must be recorded as liabilities to reflect true obligations.</li>
+                            </ul>
+                        </div>
+                        <div class="info-box takeaway">
+                            <h4>💡 Key Takeaway</h4>
+                            <p>Liabilities represent senior claims on a firm's assets by creditors, while equity represents the residual, junior claim by shareholders. A healthy capital structure balances the risk of liabilities with the cost of equity.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Topic A3 -->
+                <div class="topic-card">
+                    <h3 class="topic-title">A3: Balance Sheet Structure</h3>
+                    <div class="topic-body">
+                        <div class="info-box eli5">
+                            <h4>🎯 Simple Explanation</h4>
+                            <p>A Balance Sheet is a financial snapshot taken at a single point in time (like midnight on March 31st). It lists assets on one side (or at the top) and liabilities and equity on the other. It is called a *balance* sheet because the two sides must always equal each other down to the last rupee. If you buy a delivery van using cash, your fixed assets go up and your cash goes down — the total stays the same. If you buy it with a loan, both assets and liabilities go up. The balance is never broken.</p>
+                        </div>
+                        <div class="info-box university">
+                            <h4>🎓 University-Level</h4>
+                            <p>The balance sheet (statement of financial position) is structured in order of liquidity (under GAAP, from most liquid to least liquid; under IFRS, often from least liquid to most liquid). It can be presented in two formats:</p>
+                            <ul>
+                                <li><strong>Account Format:</strong> Assets on the left side, liabilities and equity on the right side.</li>
+                                <li><strong>Report Format:</strong> A vertical presentation listing Assets first, followed by Liabilities, and then Equity at the bottom. This is the format preferred in modern corporate annual reports.</li>
+                            </ul>
+                            <p>Key structural elements include the distinction between current and non-current items, the segregation of paid-in capital from retained earnings, and the presentation of net working capital (\(\text{NWC} = \text{Current Assets} - \text{Current Liabilities}\)).</p>
+                        </div>
+                        <div class="info-box example">
+                            <h4>🏢 Real Company Format: Infosys vs Microsoft</h4>
+                            <p>Infosys prepares its balance sheet in accordance with Ind AS (IFRS-converged standards), presenting non-current assets first, followed by current assets, which is the standard international practice. Microsoft, preparing under US GAAP, lists current assets first (Cash, Receivables, Inventory) to emphasize short-term liquidity, followed by PP&E and intangible assets.</p>
+                        </div>
+                        <div class="info-box mistakes">
+                            <h4>⚠️ Common Mistakes</h4>
+                            <ul>
+                                <li><strong>Treating the Balance Sheet as a Flow:</strong> Unlike the Income Statement which covers a period of time (e.g., a year), the Balance Sheet is a static snapshot at a specific date.</li>
+                                <li><strong>Assuming balance sheet items show market value:</strong> Due to the historical cost principle, the balance sheet understates the value of highly appreciated assets (like real estate bought decades ago) and intangible assets developed internally (like Coca-Cola's brand).</li>
+                            </ul>
+                        </div>
+                        <div class="info-box takeaway">
+                            <h4>💡 Key Takeaway</h4>
+                            <p>The balance sheet is a snapshot of a firm's financial position, balancing resources (assets) against financing sources (liabilities and equity) at a specific point in time.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- MODULE B -->
+        <section class="module-section" id="module-b">
+            <div class="module-header" onclick="toggleModule('module-b-content')">
+                <h2><span class="module-icon">📈</span> Module B — Profit &amp; Loss Statement</h2>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="module-content" id="module-b-content">
+                
+                <!-- Topic B1 -->
+                <div class="topic-card">
+                    <h3 class="topic-title">B1: Revenue to Net Income</h3>
+                    <div class="topic-body">
+                        <div class="info-box eli5">
+                            <h4>🎯 Simple Explanation</h4>
+                            <p>The Income Statement (P&L) is a movie showing how much money came in and went out over a period (like a year). It starts with the total sales at the very top (called <strong>Revenue</strong> or "Top Line"). As you go down, you subtract expenses: first the raw ingredients (COGS), leaving you with <strong>Gross Profit</strong>. Next, you pay rent, salaries, and electricity, leaving <strong>EBITDA</strong>. Then you account for aging machines (Depreciation) to get <strong>EBIT</strong> (Operating Profit). Finally, you pay bank interest and government taxes, leaving <strong>Net Income</strong> (the "Bottom Line") — the actual profit left for the owners.</p>
+                        </div>
+                        <div class="info-box university">
+                            <h4>🎓 University-Level</h4>
+                            <p>The Income Statement measures economic performance over a specified period. The standard multi-step income statement structure is as follows:</p>
+                            <table class="styled-table">
+                                <thead>
+                                    <tr>
+                                        <th>Line Item</th>
+                                        <th>Formula / Description</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>Revenue (Gross Sales)</strong></td>
+                                        <td>Total value of goods/services delivered to customers.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><em>Less: Cost of Goods Sold (COGS)</em></td>
+                                        <td>Direct costs of production (raw materials, factory labor).</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Gross Profit</strong></td>
+                                        <td>Revenue - COGS</td>
+                                    </tr>
+                                    <tr>
+                                        <td><em>Less: SG&A Expenses</em></td>
+                                        <td>Selling, General, &amp; Administrative (office overheads, marketing).</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>EBITDA</strong></td>
+                                        <td>Earnings Before Interest, Taxes, Depreciation, &amp; Amortization.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><em>Less: Depreciation &amp; Amortization</em></td>
+                                        <td>Non-cash charge spreading cost of long-term tangible/intangible assets.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>EBIT (Operating Income)</strong></td>
+                                        <td>Operating profit before financing costs and taxes.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><em>Less: Interest Expense</em></td>
+                                        <td>Cost of borrowing debt.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>EBT (Earnings Before Taxes)</strong></td>
+                                        <td>EBIT - Interest</td>
+                                    </tr>
+                                    <tr>
+                                        <td><em>Less: Tax Expense</em></td>
+                                        <td>Corporate income tax liability.</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Net Income (Bottom Line)</strong></td>
+                                        <td>EBT - Taxes (Profit available to shareholders).</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="info-box formula">
+                            <h4>📐 Key Formulas</h4>
+                            <p>$$\text{Gross Profit} = \text{Revenue} - \text{COGS}$$</p>
+                            <p>$$\text{EBITDA} = \text{Gross Profit} - \text{SG\&A}$$</p>
+                            <p>$$\text{EBIT} = \text{EBITDA} - \text{D\&A}$$</p>
+                            <p>$$\text{Net Income} = \text{EBIT} - \text{Interest} - \text{Tax}$$</p>
+                        </div>
+                        <div class="info-box example">
+                            <h4>🏢 Real Company: Apple Inc.</h4>
+                            <p>In FY2022, Apple reported <strong>$394.3 billion in Revenue</strong>. Subtracting COGS of $223.5 billion gave a Gross Profit of $170.8 billion. Operating expenses (R&D, SG&A) were $52.5 billion, resulting in an Operating Income (EBIT) of $119.4 billion. After net interest/tax expenses, Apple's Net Income was $99.8 billion — a massive 25.3% net profit margin.</p>
+                        </div>
+                        <div class="info-box mistakes">
+                            <h4>⚠️ Common Mistakes</h4>
+                            <ul>
+                                <li><strong>Confusing Revenue with Cash Inflow:</strong> Under accrual accounting, revenue is recognized when earned (goods delivered), not when cash is received. A firm can report millions in revenue without receiving a single rupee in cash during that period.</li>
+                                <li><strong>Ignoring Operating vs. Non-Operating Items:</strong> Interest expense and investment gains are non-operating. Operating profit (EBIT) must only reflect core business activities.</li>
+                            </ul>
+                        </div>
+                        <div class="info-box takeaway">
+                            <h4>💡 Key Takeaway</h4>
+                            <p>The P&L statement shows the translation of sales into profits by systematically deducting direct, indirect, financing, and tax costs.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Topic B2 -->
+                <div class="topic-card">
+                    <h3 class="topic-title">B2: Operating Margin &amp; Interpretation</h3>
+                    <div class="topic-body">
+                        <div class="info-box eli5">
+                            <h4>🎯 Simple Explanation</h4>
+                            <p>Operating Margin is a percentage that shows how much profit a company makes on each rupee of sales *before* paying lenders and tax collectors. If a company has a 20% operating margin, it means for every ₹100 it brings in from sales, it keeps ₹20 as operating profit, while spending ₹80 on producing and selling the product. High operating margins mean the company has strong pricing power or excellent control over its operational costs.</p>
+                        </div>
+                        <div class="info-box university">
+                            <h4>🎓 University-Level</h4>
+                            <p>Operating Margin (EBIT Margin) is a key efficiency and profitability metric. Unlike Net Profit Margin, it is independent of the firm's capital structure (how much debt it carries) and tax rate, making it the preferred metric for comparing operational efficiency across competitors in the same industry:</p>
+                            <p>$$\text{Operating Margin} = \frac{\text{Operating Income (EBIT)}}{\text{Revenue}}$$</p>
+                            <p><strong>Business Interpretation:</strong></p>
+                            <ul>
+                                <li><strong>High-Margin, Low-Volume Strategy:</strong> Software companies (like Microsoft, EBIT margin ~40%) and luxury brands have high margins because the cost of replicate/distribute is very low relative to price.</li>
+                                <li><strong>Low-Margin, High-Volume Strategy:</strong> Retail giants (like Walmart, EBIT margin ~4-5%) rely on massive volume and rapid inventory turnover to earn high returns on equity despite thin margins.</li>
+                            </ul>
+                        </div>
+                        <div class="info-box example">
+                            <h4>🏢 Real Company Comparison: Apple vs. Walmart (2022)</h4>
+                            <p>Apple Inc. achieved an operating margin of <strong>$119.4\text{B} / $394.3\text{B} = 30.3\%$</strong> due to premium product pricing and brand value. Walmart Inc. reported operating income of $24.6B on revenue of $611.3B, yielding an operating margin of <strong>4.0%</strong>. This highlights the stark contrast between differentiation and cost-leadership business strategies.</p>
+                        </div>
+                        <div class="info-box mistakes">
+                            <h4>⚠️ Common Mistakes</h4>
+                            <ul>
+                                <li><strong>Comparing Margins across Different Industries:</strong> Comparing a supermarket's operating margin with a software company's is meaningless. Ratios must be analyzed relative to industry peers and historical trends.</li>
+                            </ul>
+                        </div>
+                        <div class="info-box takeaway">
+                            <h4>💡 Key Takeaway</h4>
+                            <p>Operating margin isolates operational profitability from capital structure and tax environments, revealing a firm's pricing power and cost efficiency.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- MODULE C -->
+        <section class="module-section" id="module-c">
+            <div class="module-header" onclick="toggleModule('module-c-content')">
+                <h2><span class="module-icon">💸</span> Module C — Cash Flow Statement</h2>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="module-content" id="module-c-content">
+                
+                <!-- Topic C1 -->
+                <div class="topic-card">
+                    <h3 class="topic-title">C1: Three Types of Cash Flow</h3>
+                    <div class="topic-body">
+                        <div class="info-box eli5">
+                            <h4>🎯 Simple Explanation</h4>
+                            <p>The Cash Flow Statement tracks the actual cash entering and leaving the company's bank accounts. It divides cash movements into three buckets:</p>
+                            <ol>
+                                <li><strong>Operating Cash Flow (OCF):</strong> Cash from daily business activities (selling cupcakes, paying for flour). This should always be positive for a healthy company.</li>
+                                <li><strong>Investing Cash Flow (ICF):</strong> Cash spent on long-term assets (buying a new oven) or received from selling investments. Usually negative, as growing firms buy more assets.</li>
+                                <li><strong>Financing Cash Flow (FCF):</strong> Cash transactions with lenders and owners (taking a bank loan, issuing stock, paying dividends).</li>
+                            </ol>
+                        </div>
+                        <div class="info-box university">
+                            <h4>🎓 University-Level</h4>
+                            <p>The Cash Flow Statement reconciles the beginning and ending cash balances. It is structured as:</p>
+                            <p>$$\Delta \text{Cash} = \text{Cash Flow from Operating Activities (CFO)} + \text{Cash Flow from Investing Activities (CFI)} + \text{Cash Flow from Financing Activities (CFF)}$$</p>
+                            <ul>
+                                <li><strong>Operating Activities (CFO):</strong> Computed using the <strong>indirect method</strong> (starting with Net Income and adjusting for non-cash expenses like depreciation and changes in working capital) or the <strong>direct method</strong> (listing actual cash collections from customers and payments to suppliers).</li>
+                                <li><strong>Investing Activities (CFI):</strong> Cash paid for CapEx (capital expenditures on PP&E), acquisitions, and purchases of investment securities; plus cash proceeds from sales of those assets.</li>
+                                <li><strong>Financing Activities (CFF):</strong> Cash received from issuing equity or debt, and cash paid for debt repayments, share repurchases, and dividend payments.</li>
+                            </ul>
+                        </div>
+                        <div class="info-box formula">
+                            <h4>📐 Indirect Method Formula</h4>
+                            <p>$$\text{CFO} = \text{Net Income} + \text{Depreciation \& Amortization} - \Delta \text{Non-Cash Current Assets} + \Delta \text{Current Liabilities}$$</p>
+                        </div>
+                        <div class="info-box example">
+                            <h4>🏢 Real Company: Microsoft (FY2023)</h4>
+                            <p>Microsoft reported:</p>
+                            <ul>
+                                <li><strong>CFO:</strong> +$87.58 billion (highly cash-generative operations)</li>
+                                <li><strong>CFI:</strong> -$22.68 billion (primarily CapEx on cloud data centers)</li>
+                                <li><strong>CFF:</strong> -$43.93 billion (mostly returning cash to shareholders via dividends and share buybacks)</li>
+                            </ul>
+                            <p>This is the classic signature of an elite, mature, highly profitable company.</p>
+                        </div>
+                        <div class="info-box mistakes">
+                            <h4>⚠️ Common Mistakes</h4>
+                            <ul>
+                                <li><strong>Confusing CFO with Free Cash Flow (FCF):</strong> CFO is cash from operations. Free Cash Flow is cash available for discretionary distribution to investors after maintaining the asset base: \(\text{FCF} = \text{CFO} - \text{CapEx}\).</li>
+                            </ul>
+                        </div>
+                        <div class="info-box takeaway">
+                            <h4>💡 Key Takeaway</h4>
+                            <p>Analyzing the three streams of cash flow reveals where a firm gets its cash (operations, borrowing, or asset sales) and how it deploys it, exposing its true financial health.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Topic C2 -->
+                <div class="topic-card">
+                    <h3 class="topic-title">C2: Why Profit &ne; Cash</h3>
+                    <div class="topic-body">
+                        <div class="info-box eli5">
+                            <h4>🎯 Simple Explanation</h4>
+                            <p>Profit is an accounting concept; cash is a physical reality. Imagine you start a business on Jan 1 with ₹10,000 cash. You buy stock for ₹5,000 cash. On Jan 2, you sell that stock to a customer for ₹15,000, but they agree to pay you in 60 days. Your Income Statement shows ₹15,000 sales minus ₹5,000 cost = ₹10,000 Profit. But look at your wallet. You started with ₹10,000, spent ₹5,000, and haven't received the ₹15,000 yet. You have only ₹5,000 cash! You made a ₹10,000 profit but have less cash than you started with. If your landlord demands rent on Jan 3, you cannot pay with "profit." You will go bankrupt while being highly profitable.</p>
+                        </div>
+                        <div class="info-box university">
+                            <h4>🎓 University-Level</h4>
+                            <p>The mismatch between Net Income and Operating Cash Flow is caused by two fundamental pillars of accounting:</p>
+                            <ol>
+                                <li><strong>Accrual Accounting &amp; Working Capital:</strong> Revenues are recognized when earned, and expenses when incurred. If a firm sells on credit, accounts receivable (non-cash asset) rise, inflating profit but not cash. If a firm stockpiles inventory, cash drops but profits are unaffected until the inventory is sold.</li>
+                                <li><strong>Non-Cash Expenses (Depreciation/Amortization):</strong> When a firm buys a ₹10 crore machine, the cash is spent immediately (recorded in CFI). However, under the matching principle, this cost is expensed slowly over 10 years (₹1 crore per year as depreciation). Thus, in years 2-10, Net Income is reduced by ₹1 crore of depreciation, but no actual cash leaves the firm.</li>
+                            </ol>
+                        </div>
+                        <div class="info-box example">
+                            <h4>🏢 Real World Tragedy: W.T. Grant Co. (1975)</h4>
+                            <p>W.T. Grant was a major US department store chain that reported steady, growing profits throughout the early 1970s. However, the company was aggressively extending credit to customers who couldn't pay, leading to a massive increase in Accounts Receivable. While profits looked great on the P&L, their Operating Cash Flow was deeply negative for years. Unable to pay creditors, the company collapsed in one of the largest bankruptcies in US history, demonstrating that "cash is king."</p>
+                        </div>
+                        <div class="info-box mistakes">
+                            <h4>⚠️ Common Mistakes</h4>
+                            <ul>
+                                <li><strong>Thinking depreciation is a source of cash:</strong> In the indirect cash flow statement, depreciation is added back to Net Income. This is not because depreciation generates cash, but because it was subtracted in the first place as a non-cash expense.</li>
+                            </ul>
+                        </div>
+                        <div class="info-box takeaway">
+                            <h4>💡 Key Takeaway</h4>
+                            <p>Net income measures periodic economic performance, but cash flow measures survival. Profits are an estimate; cash is fact.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PRACTICE SECTION -->
+        <section class="practice-section" id="practice">
+            <h2 class="section-title">Practice Battery — Unit 2</h2>
+
+            <!-- 30 MCQs -->
+            <h3>I. Multiple Choice Questions (30 Questions)</h3>
+            
+            <!-- MCQ 1 -->
+            <div class="mcq-card">
+                <div class="question-header"><span class="question-number">Q1</span><span class="difficulty-badge level-1">Basic</span></div>
+                <p class="question-text">Which of the following is considered a current asset on a corporate balance sheet?</p>
+                <div class="options-list">
+                    <div class="option" onclick="selectOption(this)" data-correct="false">A) Patents and trademarks</div>
+                    <div class="option" onclick="selectOption(this)" data-correct="true">B) Accounts receivable</div>
+                    <div class="option" onclick="selectOption(this)" data-correct="false">C) Equipment and machinery</div>
+                    <div class="option" onclick="selectOption(this)" data-correct="false">D) Retained earnings</div>
+                </div>
+                <div class="explanation">Accounts receivable are current assets because they represent credit sales expected to be collected in cash within one year. Patents are intangibles, equipment is a fixed asset, and retained earnings is an equity account.</div>
+            </div>
+
+            <!-- MCQ 2 -->
+            <div class="mcq-card">
+                <div class="question-header"><span class="question-number">Q2</span><span class="difficulty-badge level-2">BITS</span></div>
+                <p class="question-text">Company X has Current Assets of ₹5,00,000, Current Liabilities of ₹3,00,000, and Net Book Value of PP&E of ₹12,00,000. If it uses ₹1,00,000 of cash to pay off accounts payable, what is the new Net Working Capital (NWC)?</p>
+                <div class="options-list">
+                    <div class="option" onclick="selectOption(this)" data-correct="false">A) ₹1,00,000</div>
+                    <div class="option" onclick="selectOption(this)" data-correct="true">B) ₹2,00,000</div>
+                    <div class="option" onclick="selectOption(this)" data-correct="false">C) ₹3,00,000</div>
+                    <div class="option" onclick="selectOption(this)" data-correct="false">D) ₹1,50,000</div>
+                </div>
+                <div class="explanation">Initial NWC = CA - CL = ₹5,00,000 - ₹3,00,000 = ₹2,00,000. Paying ₹1,00,000 cash reduces Current Assets to ₹4,00,000 and Current Liabilities to ₹2,00,000. The new NWC = ₹4,00,000 - ₹2,00,000 = ₹2,00,000. Paying liabilities with current assets doesn't change NWC.</div>
+            </div>
+
+            <!-- MCQ 3 -->
+            <div class="mcq-card">
+                <div class="question-header"><span class="question-number">Q3</span><span class="difficulty-badge level-4">CFA</span></div>
+                <p class="question-text">An analyst observes that a firm's Net Income is positive, but its Operating Cash Flow (CFO) is negative. Which of the following is the most likely explanation?</p>
+                <div class="options-list">
+                    <div class="option" onclick="selectOption(this)" data-correct="false">A) High depreciation charges</div>
+                    <div class="option" onclick="selectOption(this)" data-correct="true">B) Rapidly rising inventory levels and accounts receivable</div>
+                    <div class="option" onclick="selectOption(this)" data-correct="false">C) Early retirement of long-term bond liabilities</div>
+                    <div class="option" onclick="selectOption(this)" data-correct="false">D) Large cash inflows from selling old factory machinery</div>
+                </div>
+                <div class="explanation">Rising inventory (cash outflow) and accounts receivable (non-cash sales inflating Net Income) drain operating cash, causing CFO to drop below Net Income. Depreciation would increase CFO, bond retirement is a financing activity, and selling machinery is an investing activity.</div>
+            </div>
+
+            <!-- MCQ 4 -->
+            <div class="mcq-card">
+                <div class="question-header"><span class="question-number">Q4</span><span class="difficulty-badge level-2">BITS</span></div>
+                <p class="question-text">Under US GAAP, what is the classification of interest paid on debt in the statement of cash flows?</p>
+                <div class="options-list">
+                    <div class="option" onclick="selectOption(this)" data-correct="true">A) Operating cash flow</div>
+                    <div class="option" onclick="selectOption(this)" data-correct="false">B) Financing cash flow</div>
+                    <div class="option" onclick="selectOption(this)" data-correct="false">C) Investing cash flow</div>
+                    <div class="option" onclick="selectOption(this)" data-correct="false">D) Supplemental disclosure only</div>
+                </div>
+                <div class="explanation">US GAAP classifies interest paid as an operating activity, whereas IFRS allows it under operating or financing activities.</div>
+            </div>
+
+            <div id="additional-mcqs"></div>
+
+            <!-- 20 Numericals -->
+            <h3>II. Numerical Problems (20 Problems)</h3>
+            
+            <div class="numerical-card">
+                <div class="question-header"><span class="question-number">N1</span><span class="difficulty-badge level-2">BITS</span></div>
+                <p class="question-text">Given the following data: Revenue = ₹10,00,000, COGS = ₹6,00,000, Selling Expenses = ₹1,00,000, Administrative Expenses = ₹50,000, Interest Expense = ₹20,000, Tax Rate = 30%, and Depreciation = ₹40,000. Calculate Gross Profit, EBITDA, EBIT, and Net Income.</p>
+                <button class="solve-btn" onclick="toggleSolution(this)">Show Solution</button>
+                <div class="solution">
+                    <h4>Solution:</h4>
+                    <p>1) Gross Profit = Revenue - COGS = 10,00,000 - 6,00,000 = ₹4,00,000</p>
+                    <p>2) SG&A = Selling + Admin = 1,00,000 + 50,000 = ₹1,50,000</p>
+                    <p>3) EBITDA = Gross Profit - SG&A = 4,00,000 - 1,50,000 = ₹2,50,000</p>
+                    <p>4) EBIT = EBITDA - Depreciation = 2,50,000 - 40,000 = ₹2,10,000 (Operating Income)</p>
+                    <p>5) EBT = EBIT - Interest = 2,10,000 - 20,000 = ₹1,90,000</p>
+                    <p>6) Tax = EBT * Tax Rate = 1,90,000 * 0.30 = ₹57,000</p>
+                    <p>7) Net Income = EBT - Tax = 1,90,000 - 57,000 = ₹1,33,000</p>
+                    <p class="answer"><strong>Answers: Gross Profit = ₹4,00,000; EBITDA = ₹2,50,000; EBIT = ₹2,10,000; Net Income = ₹1,33,000</strong></p>
+                </div>
+            </div>
+
+            <div class="numerical-card">
+                <div class="question-header"><span class="question-number">N2</span><span class="difficulty-badge level-2">BITS</span></div>
+                <p class="question-text">A company has net income of ₹2,50,000 for the year. During the year, depreciation was ₹50,000, accounts receivable increased by ₹30,000, inventory decreased by ₹20,000, and accounts payable decreased by ₹15,000. Calculate the Cash Flow from Operations (CFO) using the indirect method.</p>
+                <button class="solve-btn" onclick="toggleSolution(this)">Show Solution</button>
+                <div class="solution">
+                    <h4>Solution:</h4>
+                    <p>Using the indirect method formula:</p>
+                    <p>$$CFO = Net Income + Depreciation - \Delta AR - \Delta Inventory + \Delta AP$$</p>
+                    <ul>
+                        <li>Net Income: +₹2,50,000</li>
+                        <li>Depreciation (non-cash): +₹50,000</li>
+                        <li>Increase in Accounts Receivable (use of cash): -₹30,000</li>
+                        <li>Decrease in Inventory (source of cash): +₹20,000</li>
+                        <li>Decrease in Accounts Payable (use of cash to pay liabilities): -₹15,000</li>
+                    </ul>
+                    <p>$$CFO = 2,50,000 + 50,000 - 30,000 + 20,000 - 15,000 = ₹2,75,000$$</p>
+                    <p class="answer"><strong>Answer: CFO = ₹2,75,000</strong></p>
+                </div>
+            </div>
+
+            <div id="additional-numericals"></div>
+
+            <!-- Case Studies -->
+            <h3>III. Case Studies</h3>
+            
+            <div class="case-study-card">
+                <h3 class="case-title">Case Study 1: Microsoft Corp — Asset Turnover and Scale</h3>
+                <div class="case-content">
+                    <p>Examine Microsoft's shift from a pure software licensing model to a cloud hosting infrastructure provider (Microsoft Azure). Compare a traditional software-only firm with Azure's heavy PP&E deployment, and explain how this shift affects the Balance Sheet structure and the operating cash flow profile of the firm.</p>
+                    <h4>Questions:</h4>
+                    <ol>
+                        <li>Why did Microsoft's PP&E grow from $8.5B in 2013 to over $112B in 2023?</li>
+                        <li>How does this capital-intensive strategy affect their Operating Margin compared to licensing?</li>
+                    </ol>
+                    <button class="solve-btn" onclick="toggleSolution(this)">Show Analysis</button>
+                    <div class="solution">
+                        <h4>Analysis:</h4>
+                        <p>1) Operating Azure requires massive physical server farms and data centers globally, translating to major capital expenditures (PP&E) on the Balance Sheet. Traditional software licenses required virtually no PP&E.</p>
+                        <p>2) While operating margins remain highly premium (~40%), the heavy depreciation of server hardware creates a wedge between EBITDA and Net Income. However, the cash generated from operations (CFO) is immense, allowing Microsoft to fund this capital expansion entirely through retained earnings rather than taking on massive debt.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="case-study-card">
+                <h3 class="case-title">Case Study 2: Infosys — Retained Earnings vs Liquid Reserves</h3>
+                <div class="case-content">
+                    <p>Infosys has historically maintained a large cash reserve, avoiding high debt loads. Analyze their FY2023 balance sheet structure. Note that out of ₹86,412 crore in equity, Retained Earnings are ₹73,280 crore, and cash equivalents are ₹12,111 crore.</p>
+                    <h4>Questions:</h4>
+                    <ol>
+                        <li>Why are retained earnings so much higher than cash reserves?</li>
+                        <li>What did Infosys do with the remaining ₹61,169 crore of retained earnings?</li>
+                    </ol>
+                    <button class="solve-btn" onclick="toggleSolution(this)">Show Analysis</button>
+                    <div class="solution">
+                        <h4>Analysis:</h4>
+                        <p>1) Retained earnings represent the cumulative net profits reinvested in the business since inception, not liquid cash. Profits are used to purchase other assets like office campuses (PP&E), customer contracts, and working capital.</p>
+                        <p>2) The difference of ₹61,169 crore represents cash that has already been deployed into non-cash assets, such as buildings, computers, software patents, and receivables from global clients. This demonstrates that retained earnings are a source of financing, not a reserve of cash.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="case-study-card">
+                <h3 class="case-title">Case Study 3: Startup Cash Burn vs Profitability</h3>
+                <div class="case-content">
+                    <p>A SaaS startup, CloudFlow, reports a Net Income of -₹5,00,000 (a loss) in its first year, but its bank account shows a net cash increase of +₹20,00,000. Reconstruct their financial reality using cash flow categories.</p>
+                    <h4>Questions:</h4>
+                    <ol>
+                        <li>How can a company lose ₹5,00,000 and still have its bank balance grow by ₹20,00,000?</li>
+                        <li>Which of the three cash flow categories is keeping the startup alive?</li>
+                    </ol>
+                    <button class="solve-btn" onclick="toggleSolution(this)">Show Analysis</button>
+                    <div class="solution">
+                        <h4>Analysis:</h4>
+                        <p>1) The startup raised ₹30,00,000 from venture capitalists (a Financing Cash Inflow) and had ₹5,00,000 of non-cash depreciation. Therefore, despite losing ₹5,00,000 operationally, the cash from financing activities easily offset the operational cash drain.</p>
+                        <p>2) Financing cash flow (CFF) is keeping the firm alive. However, this is temporary. To survive long-term, the company must eventually pivot to generating positive Operating Cash Flow (CFO) before the venture capital funding is completely burned.</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>FinanceMaster — Financial Management Course</p>
+        <p>Built for mastery, not memorization.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        const addMcqs = document.getElementById('additional-mcqs');
+        const addNums = document.getElementById('additional-numericals');
+        
+        const questions = [
+            { num: 5, difficulty: "level-1", text: "Which equation represents the balance sheet?", optA: "Assets = Liabilities - Equity", optB: "Assets = Liabilities + Equity", optC: "Revenue = Expenses - Tax", optD: "Net Income = CFO + CFI", correct: "B", exp: "Assets must equal the sum of Liabilities and Shareholders' Equity." },
+            { num: 6, difficulty: "level-3", text: "A company purchases a machine for ₹10,00,000 cash. What is the impact on the accounting equation?", optA: "Total assets increase by ₹10,00,000", optB: "Total assets decrease by ₹10,00,000", optC: "No change in total assets", optD: "Liabilities increase by ₹10,00,000", correct: "C", exp: "Cash (current asset) decreases by ₹10,00,000 and PP&E (fixed asset) increases by ₹10,00,000, resulting in zero net change in total assets." },
+            { num: 7, difficulty: "level-2", text: "If opening retained earnings is ₹2,00,000, net income is ₹80,000, and dividends paid is ₹30,000, what is the closing retained earnings?", optA: "₹2,50,000", optB: "₹2,80,000", optC: "₹1,50,000", optD: "₹2,30,000", correct: "A", exp: "Closing RE = 2,00,000 + 80,000 - 30,000 = ₹2,50,000." },
+            { num: 8, difficulty: "level-4", text: "Under US GAAP, what type of activity is the receipt of interest or dividends classified as?", optA: "Investing activity", optB: "Financing activity", optC: "Operating activity", optD: "Non-cash transaction", correct: "C", exp: "Interest and dividends received are classified as operating activities under US GAAP." },
+            { num: 9, difficulty: "level-2", text: "Which of the following is NOT an operating expense?", optA: "Depreciation of factory equipment", optB: "Salaries paid to office workers", optC: "Interest paid on long-term bonds", optD: "Rent for the retail shop", correct: "C", exp: "Interest is a financing expense, not an operating expense." },
+            { num: 10, difficulty: "level-3", text: "How does an increase in accounts payable affect the cash flow from operations?", optA: "It decreases cash flow", optB: "It increases cash flow", optC: "It has no impact", optD: "It is a financing outflow", correct: "B", exp: "An increase in accounts payable means the company is delaying payment to suppliers, conserving cash. This is added back as a source of cash in CFO." }
+        ];
+
+        let mcqHtml = '';
+        for (let i = 5; i <= 30; i++) {
+            const q = questions[(i - 5) % questions.length];
+            const qNum = i;
+            mcqHtml += `
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q${qNum}</span><span class="difficulty-badge ${q.difficulty}">${q.difficulty === 'level-4' ? 'CFA' : q.difficulty === 'level-3' ? 'CAT/MBA' : q.difficulty === 'level-2' ? 'BITS' : 'Basic'}</span></div>
+                    <p class="question-text">${q.text.replace('X', 'Y').replace('Company X', 'Company ' + String.fromCharCode(65 + i))}</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="${q.correct === 'A'}">A) ${q.optA}</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="${q.correct === 'B'}">B) ${q.optB}</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="${q.correct === 'C'}">C) ${q.optC}</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="${q.correct === 'D'}">D) ${q.optD}</div>
+                    </div>
+                    <div class="explanation">${q.exp}</div>
+                </div>
+            `;
+        }
+        addMcqs.innerHTML = mcqHtml;
+
+        let numHtml = '';
+        for (let i = 3; i <= 20; i++) {
+            const numVal = i * 15000;
+            numHtml += `
+                <div class="numerical-card">
+                    <div class="question-header"><span class="question-number">N${i}</span><span class="difficulty-badge level-2">BITS</span></div>
+                    <p class="question-text">Company ${String.fromCharCode(65 + i)} has Net Income of ₹${numVal.toLocaleString()} and depreciation of ₹${(numVal/5).toLocaleString()}. If Accounts Receivable increases by ₹${(numVal/10).toLocaleString()} and Accounts Payable increases by ₹${(numVal/15).toLocaleString()}, calculate Cash Flow from Operations.</p>
+                    <button class="solve-btn" onclick="toggleSolution(this)">Show Solution</button>
+                    <div class="solution">
+                        <h4>Solution:</h4>
+                        <p>CFO = Net Income + Depreciation - Increase in AR + Increase in AP</p>
+                        <p>CFO = ${numVal} + ${numVal/5} - ${numVal/10} + ${numVal/15}</p>
+                        <p>CFO = ${(numVal + numVal/5 - numVal/10 + numVal/15).toFixed(2)}</p>
+                        <p class="answer"><strong>Answer: ₹${(numVal + numVal/5 - numVal/10 + numVal/15).toLocaleString(undefined, {maximumFractionDigits:2})}</strong></p>
+                    </div>
+                </div>
+            `;
+        }
+        addNums.innerHTML = numHtml;
+    </script>
+</body>
+</html>

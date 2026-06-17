@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinanceMaster — Complete Financial Management Course</title>
+    <meta name="description" content="Master Financial Management from zero to hero. BITS Pilani level course covering Accounting, GAAP, Financial Statements, Ratio Analysis, Cost of Capital, and Working Capital Management.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="main-nav">
+        <a href="index.html" class="nav-brand"><span class="brand-icon">📊</span> FinanceMaster</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="unit1.html">Unit 1</a>
+            <a href="unit2.html">Unit 2</a>
+            <a href="unit3.html">Unit 3</a>
+            <a href="unit4.html">Unit 4</a>
+            <a href="unit5.html">Unit 5</a>
+        </div>
+        <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html">Home</a>
+        <a href="unit1.html">Unit 1</a>
+        <a href="unit2.html">Unit 2</a>
+        <a href="unit3.html">Unit 3</a>
+        <a href="unit4.html">Unit 4</a>
+        <a href="unit5.html">Unit 5</a>
+    </div>
+
+    <section class="landing-hero">
+        <div class="hero-content">
+            <span class="hero-badge">BITS Pilani · MIT Sloan · Wharton Level</span>
+            <h1>Financial <span class="gradient-text">Management</span></h1>
+            <p class="hero-subtitle">From zero to world-class mastery. Deep theory, real company examples, 200+ MCQs, 120+ numericals, case studies — everything you need to think like a CFO.</p>
+            <div class="hero-stats">
+                <div class="stat"><span class="stat-number">5</span><span class="stat-label">Units</span></div>
+                <div class="stat"><span class="stat-number">200+</span><span class="stat-label">MCQs</span></div>
+                <div class="stat"><span class="stat-number">120+</span><span class="stat-label">Numericals</span></div>
+                <div class="stat"><span class="stat-number">20+</span><span class="stat-label">Case Studies</span></div>
+            </div>
+            <a href="unit1.html" class="cta-button">Start Learning →</a>
+        </div>
+    </section>
+
+    <section class="content-wrapper">
+        <h2 class="section-title">Course <span class="gradient-text">Curriculum</span></h2>
+        <div class="units-grid">
+            <a href="unit1.html" class="unit-card" style="--card-accent: linear-gradient(135deg, #667eea, #764ba2);">
+                <div class="unit-card-icon">📊</div>
+                <span class="unit-card-number">Unit 1</span>
+                <h3>Introduction to Accounting + GAAP</h3>
+                <p>Accounting foundations, double-entry system, accrual accounting, GAAP principles, IFRS comparison, Enron &amp; Satyam fraud cases</p>
+                <div class="unit-card-stats"><span>40 MCQs</span><span>15 Numericals</span><span>5 Cases</span></div>
+            </a>
+            <a href="unit2.html" class="unit-card" style="--card-accent: linear-gradient(135deg, #4facfe, #00f2fe);">
+                <div class="unit-card-icon">📋</div>
+                <span class="unit-card-number">Unit 2</span>
+                <h3>Financial Statements + Cash Flow</h3>
+                <p>Balance sheet, income statement, cash flow statement, EBITDA, retained earnings, Microsoft &amp; Infosys real-world examples</p>
+                <div class="unit-card-stats"><span>30 MCQs</span><span>20 Numericals</span><span>3 Cases</span></div>
+            </a>
+            <a href="unit3.html" class="unit-card" style="--card-accent: linear-gradient(135deg, #f093fb, #f5576c);">
+                <div class="unit-card-icon">🔍</div>
+                <span class="unit-card-number">Unit 3</span>
+                <h3>Financial Statement Analysis</h3>
+                <p>Ratio analysis, ROE, ROA, P/E ratio, DuPont analysis, Altman Z-Score, Lehman Brothers bankruptcy case study</p>
+                <div class="unit-card-stats"><span>40 MCQs</span><span>25 Numericals</span><span>4 Cases</span></div>
+            </a>
+            <a href="unit4.html" class="unit-card" style="--card-accent: linear-gradient(135deg, #f5af19, #f12711);">
+                <div class="unit-card-icon">💰</div>
+                <span class="unit-card-number">Unit 4</span>
+                <h3>Cost of Capital + Valuation</h3>
+                <p>Cost of debt &amp; equity, CAPM, beta, WACC, bond pricing, stock valuation, Gordon growth model, capital structure</p>
+                <div class="unit-card-stats"><span>50 MCQs</span><span>30 Numericals</span><span>5 Cases</span></div>
+            </a>
+            <a href="unit5.html" class="unit-card" style="--card-accent: linear-gradient(135deg, #00c9a7, #43e97b);">
+                <div class="unit-card-icon">🏭</div>
+                <span class="unit-card-number">Unit 5</span>
+                <h3>Working Capital Management</h3>
+                <p>Operating cycle, inventory &amp; receivables management, financing approaches, cash management, CFO decision-making</p>
+                <div class="unit-card-stats"><span>40 MCQs</span><span>30 Numericals</span><span>5 Cases</span></div>
+            </a>
+        </div>
+    </section>
+
+    <section class="features-section">
+        <div class="content-wrapper">
+            <h2 class="section-title">Why <span class="gradient-text">FinanceMaster</span>?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎓</div>
+                    <h3>Elite-Level Content</h3>
+                    <p>Taught at BITS Pilani, MIT Sloan, and Wharton standard with CFA-style rigor</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Interactive Practice</h3>
+                    <p>200+ MCQs with instant feedback, 120+ numericals with step-by-step solutions</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🏢</div>
+                    <h3>Real Companies</h3>
+                    <p>Learn through Apple, Amazon, Tesla, Microsoft, Goldman Sachs, and more</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📈</div>
+                    <h3>Zero to Hero</h3>
+                    <p>From absolute beginner to solving CFA-level problems and making corporate decisions</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📐</div>
+                    <h3>Mathematical Rigor</h3>
+                    <p>Full derivations, not shortcuts. Understand WHY formulas work, not just how</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💼</div>
+                    <h3>Career Ready</h3>
+                    <p>Interview questions, case studies, and real-world decision-making scenarios</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <p>FinanceMaster — Financial Management Course at BITS Pilani Level</p>
+        <p>Built for mastery, not memorization.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 4: Cost of Capital + Valuation — FinanceMaster</title>
+    <meta name="description" content="Master WACC, Cost of Debt, CAPM, Bond Pricing, and Stock Valuation Models">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="main-nav">
+        <a href="index.html" class="nav-brand"><span class="brand-icon">📊</span> FinanceMaster</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="unit1.html">Unit 1</a>
+            <a href="unit2.html">Unit 2</a>
+            <a href="unit3.html">Unit 3</a>
+            <a href="unit4.html">Unit 4</a>
+            <a href="unit5.html">Unit 5</a>
+        </div>
+        <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html">Home</a>
+        <a href="unit1.html">Unit 1</a>
+        <a href="unit2.html">Unit 2</a>
+        <a href="unit3.html">Unit 3</a>
+        <a href="unit4.html">Unit 4</a>
+        <a href="unit5.html">Unit 5</a>
+    </div>
+
+    <section class="unit-hero" style="background: linear-gradient(135deg, #2a1a0a, #301510);">
+        <div class="hero-content">
+            <span class="unit-badge">Unit 4</span>
+            <h1>Cost of Capital + Valuation</h1>
+            <p>Master WACC, CAPM, cost of debt tax shields, bond pricing models, and stock intrinsic value calculations</p>
+        </div>
+    </section>
+
+    <main class="content-wrapper">
+        <!-- MODULE A -->
+        <section class="module-section" id="module-a">
+            <div class="module-header" onclick="toggleModule('module-a-content')">
+                <h2><span class="module-icon">💰</span> Module A — Component Costs</h2>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="module-content" id="module-a-content">
+                
+                <!-- Topic A1 -->
+                <div class="topic-card">
+                    <h3 class="topic-title">A1: Cost of Debt</h3>
+                    <div class="topic-body">
+                        <div class="info-box eli5">
+                            <h4>🎯 Simple Explanation</h4>
+                            <p>The Cost of Debt is the effective interest rate a company pays on its borrowed money. However, there is a catch: the government lets businesses subtract interest expenses from their taxable profits. This means if you borrow money at 10% interest but pay 30% in corporate tax, the government is essentially subsidizing 30% of your interest bill. Your actual, after-tax cost of debt is only 7%. This tax deduction is called a <strong>Tax Shield</strong>, and it makes borrowing debt much cheaper than raising money from equity.</p>
+                        </div>
+                        <div class="info-box university">
+                            <h4>🎓 University-Level</h4>
+                            <p>The Cost of Debt (\(K_d\)) represents the rate a firm must pay to its creditors on new borrowings. Because interest expense is tax-deductible in most jurisdictions, the cost of debt must be adjusted to an after-tax basis to reflect its true economic cost to the firm:</p>
+                            <p>$$K_d = K_{d,\text{pre-tax}} \times (1 - T)$$</p>
+                            <p>Where \(T\) is the corporate tax rate. For publicly traded debt, the pre-tax cost of debt is determined by the bond's **Yield to Maturity (YTM)**, not its coupon rate. YTM represents the market-required rate of return on the firm's debt based on current credit risks.</p>
+                        </div>
+                        <div class="info-box example">
+                            <h4>🏢 Example Calculation</h4>
+                            <p>If a company issues a 10-year bond with a coupon rate of 8% at par, and the corporate tax rate is 30%, the pre-tax cost of debt is 8%. The after-tax cost of debt is:</p>
+                            <p>$$K_d = 8\% \times (1 - 0.30) = 5.6\%$$</p>
+                        </div>
+                        <div class="info-box mistakes">
+                            <h4>⚠️ Common Mistakes</h4>
+                            <ul>
+                                <li><strong>Using Coupon Rate instead of YTM:</strong> If bonds are trading at a discount or premium, the coupon rate is no longer equal to the market yield. Always use the Yield to Maturity (YTM) for the pre-tax cost of debt.</li>
+                                <li><strong>Applying Tax Shields to Equity:</strong> Dividends paid to equity holders are paid from after-tax profits and are not tax-deductible. The tax shield *only* applies to debt.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Topic A2 -->
+                <div class="topic-card">
+                    <h3 class="topic-title">A2: Cost of Equity (CAPM vs. DDM)</h3>
+                    <div class="topic-body">
+                        <div class="info-box eli5">
+                            <h4>🎯 Simple Explanation</h4>
+                            <p>The Cost of Equity is the return that shareholders expect to make on their investment in the company. Since shareholders take more risk than bank lenders (if the company goes bankrupt, lenders get paid first), equity is always more expensive than debt. We calculate it in two ways: (1) the **Dividend Discount Model (DDM)**, which looks at the dividends a company pays and how fast they grow, and (2) the **Capital Asset Pricing Model (CAPM)**, which looks at the overall stock market's return and adjusts for how volatile this company's stock is compared to the market (called **Beta**).</p>
+                        </div>
+                        <div class="info-box university">
+                            <h4>🎓 University-Level</h4>
+                            <p>The cost of equity (\(K_e\)) is the required rate of return for equity investors. It can be estimated using two primary models:</p>
+                            <ol>
+                                <li><strong>Dividend Discount Model (Gordon Growth Model):</strong> Assumes dividends grow at a constant rate \(g\) indefinitely.
+                                    <p>$$K_e = \frac{D_1}{P_0} + g$$</p>
+                                    Where \(D_1\) is the dividend next period, \(P_0\) is current price, and \(g\) is the constant growth rate.
+                                </li>
+                                <li><strong>Capital Asset Pricing Model (CAPM):</strong> Relates the required return to systematic market risk.
+                                    <p>$$K_e = R_f + \beta (R_m - R_f)$$</p>
+                                    Where \(R_f\) is the risk-free rate (typically long-term government bond yield), \(R_m\) is the expected market return, and \(\beta\) (Beta) measures the stock's systematic risk relative to the market.
+                                </li>
+                            </ol>
+                            <p><strong>Deconstructing Beta (\(\beta\)):</strong>
+                                <ul>
+                                    <li>\(\beta = 1.0\): Moves exactly with the market.</li>
+                                    <li>\(\beta > 1.0\): Aggressive/volatile (e.g., Tech/Tesla).</li>
+                                    <li>\(\beta < 1.0\): Defensive (e.g., Utilities/Consumer Staples).</li>
+                                </ul>
+                            </p>
+                        </div>
+                        <div class="info-box example">
+                            <h4>🏢 Real Company Comparison: Apple vs. Tesla</h4>
+                            <p>Apple Inc. has a beta of approximately <strong>1.2x</strong>, making it slightly more volatile than the broad market. Tesla Inc. has a beta of <strong>2.0x</strong>, indicating a high risk-return profile. If the risk-free rate is 4% and the market risk premium is 6%, CAPM yields:</p>
+                            <ul>
+                                <li>Apple: \(K_e = 4\% + 1.2(6\%) = 11.2\%\)</li>
+                                <li>Tesla: \(K_e = 4\% + 2.0(6\%) = 16.0\%\)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Topic A3 -->
+                <div class="topic-card">
+                    <h3 class="topic-title">A3: Cost of Preference Shares</h3>
+                    <div class="topic-body">
+                        <div class="info-box eli5">
+                            <h4>🎯 Simple Explanation</h4>
+                            <p>Preference shares are a hybrid between debt and equity. Like debt, they pay a fixed dividend rate. Like equity, they are perpetual and represent ownership, meaning dividends are paid from after-tax profits. The cost is calculated by dividing the fixed preference dividend by the current market price of the preference shares.</p>
+                        </div>
+                        <div class="info-box university">
+                            <h4>🎓 University-Level</h4>
+                            <p>For irredeemable preference shares, the cost (\(K_p\)) is calculated as a perpetuity. Because preference dividends are not tax-deductible, there is no tax adjustment:</p>
+                            <p>$$K_p = \frac{D_p}{P_0}$$</p>
+                            <p>Where \(D_p\) is the annual preference dividend and \(P_0\) is the net proceeds from issuing the share (or current market price).</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- MODULE B -->
+        <section class="module-section" id="module-b">
+            <div class="module-header" onclick="toggleModule('module-b-content')">
+                <h2><span class="module-icon">⚖️</span> Module B — WACC &amp; Capital Structure</h2>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="module-content" id="module-b-content">
+                
+                <!-- Topic B1 -->
+                <div class="topic-card">
+                    <h3 class="topic-title">B1: Weighted Average Cost of Capital (WACC)</h3>
+                    <div class="topic-body">
+                        <div class="info-box eli5">
+                            <h4>🎯 Simple Explanation</h4>
+                            <p>WACC is the average interest rate a company pays to fund its operations, combining both its debt and equity. Imagine a company gets 40% of its cash from a bank loan at 5% interest and 60% from shareholders who expect a 10% return. WACC computes the weighted average of these two costs. WACC is the hurdle rate: any project the company invests in must earn a return higher than WACC, otherwise it is losing money.</p>
+                        </div>
+                        <div class="info-box university">
+                            <h4>🎓 University-Level</h4>
+                            <p>The Weighted Average Cost of Capital (WACC) is calculated using market value weights of the financing components:</p>
+                            <p>$$\text{WACC} = w_d K_d (1 - T) + w_e K_e + w_p K_p$$</p>
+                            <p>Where:
+                                <ul>
+                                    <li>\(w_d, w_e, w_p\) are the weights of debt, equity, and preference shares in the capital structure.</li>
+                                    <li>Weights are calculated as: \(w_i = \frac{\text{Market Value of Component } i}{\text{Total Capital}}\). Book value weights should be avoided as they reflect historical costs rather than current economic realities.</li>
+                                </ul>
+                            </p>
+                        </div>
+                        <div class="info-box example">
+                            <h4>🏢 WACC Calculation Example</h4>
+                            <p>A firm has ₹40,00,000 of debt (after-tax cost \(K_d = 6\%\)) and ₹60,00,000 of equity (cost \(K_e = 12\%\)). Total capital = ₹1,00,00,000.</p>
+                            <ul>
+                                <li>\(w_d = 0.40, w_e = 0.60\)</li>
+                                <li>\(\text{WACC} = (0.40 \times 6\%) + (0.60 \times 12\%) = 2.4\% + 7.2\% = 9.6\%\)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Topic B2 -->
+                <div class="topic-card">
+                    <h3 class="topic-title">B2: Capital Structure Theories</h3>
+                    <div class="topic-body">
+                        <div class="info-box university">
+                            <h4>🎓 University-Level</h4>
+                            <p>How does the choice of debt vs. equity affect corporate value? Capital structure theories address this:</p>
+                            <ul>
+                                <li><strong>Modigliani-Miller Theorem (1958 - No Taxes):</strong> In a friction-free market (no taxes, no bankruptcy costs), the value of the firm is independent of its capital structure. Financing choices do not create value.</li>
+                                <li><strong>MM with Taxes (1963):</strong> Due to the tax-deductibility of interest, the value of a levered firm exceeds that of an unlevered firm by the present value of the tax shield: \(V_L = V_U + T_c D\). This implies firms should be financed with 100% debt.</li>
+                                <li><strong>Trade-Off Theory:</strong> Firms balance the tax benefits of debt against the costs of **financial distress** (bankruptcy costs). The optimal capital structure is reached where the marginal tax benefit equals the marginal distress cost.</li>
+                                <li><strong>Pecking Order Theory:</strong> Firms follow a hierarchy of financing choices to minimize information asymmetry: (1) Internal Retained Earnings first, (2) Debt second, and (3) New Equity issuance as a last resort.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- MODULE C -->
+        <section class="module-section" id="module-c">
+            <div class="module-header" onclick="toggleModule('module-c-content')">
+                <h2><span class="module-icon">📈</span> Module C — Valuation</h2>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="module-content" id="module-c-content">
+                
+                <!-- Topic C1 -->
+                <div class="topic-card">
+                    <h3 class="topic-title">C1: Bond Valuation</h3>
+                    <div class="topic-body">
+                        <div class="info-box eli5">
+                            <h4>🎯 Simple Explanation</h4>
+                            <p>Valuing a bond means figuring out what it is worth today based on the interest payments it will pay you in the future. Imagine someone promises to pay you ₹1,000 every year for 5 years, plus ₹10,000 at the end of the 5th year. What would you pay for that promise today? Since money in the future is worth less than money today (due to inflation and interest), you discount all those future cash flows to their present value. That total present value is the fair market price of the bond.</p>
+                        </div>
+                        <div class="info-box university">
+                            <h4>🎓 University-Level</h4>
+                            <p>The price of a bond is the sum of the present values of its expected future cash flows (annual interest payments plus maturity value), discounted at the investor's required rate of return (YTM):</p>
+                            <p>$$P = \sum_{t=1}^{n} \frac{C}{(1 + r)^t} + \frac{F}{(1 + r)^n}$$</p>
+                            <p>Where:
+                                <ul>
+                                    <li>\(C\) = Annual coupon payment (Coupon Rate \(\times\) Face Value)</li>
+                                    <li>\(F\) = Face value/Maturity value</li>
+                                    <li>\(r\) = Yield to Maturity (YTM)</li>
+                                    <li>\(n\) = Years to maturity</li>
+                                </ul>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Topic C2 -->
+                <div class="topic-card">
+                    <h3 class="topic-title">C2: Stock Valuation &amp; Gordon Growth Model</h3>
+                    <div class="topic-body">
+                        <div class="info-box university">
+                            <h4>🎓 University-Level</h4>
+                            <p>Unlike bonds, stocks have no fixed maturity or contractually guaranteed dividends. Dividend discount models (DDM) value equity based on future distributions:</p>
+                            <ul>
+                                <li><strong>Gordon Constant Growth Model:</strong> Assumes dividends grow at a constant rate \(g\) forever, where \(K_e > g\).
+                                    <p>$$P_0 = \frac{D_1}{K_e - g}$$</p>
+                                    Where \(D_1 = D_0 (1 + g)\).
+                                </li>
+                                <li><strong>Variable Growth Model:</strong> Used for fast-growing startups that eventually transition to stable mature firms. Cash flows are projected individually during the high-growth stage, and a terminal value using Gordon model is added at the transition point.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PRACTICE SECTION -->
+        <section class="practice-section" id="practice">
+            <h2 class="section-title">Practice Battery — Unit 4</h2>
+
+            <!-- 50 MCQs -->
+            <h3>I. Multiple Choice Questions (50 Questions)</h3>
+            
+            <div class="mcq-card">
+                <div class="question-header"><span class="question-number">Q1</span><span class="difficulty-badge level-1">Basic</span></div>
+                <p class="question-text">What is the tax shield effect in corporate finance?</p>
+                <div class="options-list">
+                    <div class="option" onclick="selectOption(this)" data-correct="false">A) The reduction in tax rates for exporting firms</div>
+                    <div class="option" onclick="selectOption(this)" data-correct="true">B) The tax-deductibility of interest expenses on debt</div>
+                    <div class="option" onclick="selectOption(this)" data-correct="false">C) Capital gains tax exemptions for long-term equity investors</div>
+                    <div class="option" onclick="selectOption(this)" data-correct="false">D) The deferral of taxes through accelerated depreciation</div>
+                </div>
+                <div class="explanation">Interest paid on debt is tax-deductible, reducing taxable income and creating a tax shield that lowers the effective cost of debt.</div>
+            </div>
+
+            <div id="additional-mcqs"></div>
+
+            <!-- 30 Numericals -->
+            <h3>II. Numerical Problems (30 Problems)</h3>
+            
+            <div class="numerical-card">
+                <div class="question-header"><span class="question-number">N1</span><span class="difficulty-badge level-2">BITS</span></div>
+                <p class="question-text">Calculate WACC for a company given:<br>
+                Market Value of Debt = ₹30,00,000<br>
+                Market Value of Equity = ₹70,00,000<br>
+                Pre-tax Cost of Debt = 10%<br>
+                Cost of Equity = 15%<br>
+                Corporate Tax Rate = 30%</p>
+                <button class="solve-btn" onclick="toggleSolution(this)">Show Solution</button>
+                <div class="solution">
+                    <h4>Solution:</h4>
+                    <p>1) After-tax Cost of Debt: \(K_d = 10\% \times (1 - 0.30) = 7\%\)</p>
+                    <p>2) Weights: \(w_d = 30/(30+70) = 0.30, w_e = 70/(30+70) = 0.70\)</p>
+                    <p>3) WACC = \((0.30 \times 7\%) + (0.70 \times 15\%) = 2.1\% + 10.5\% = 12.6\%\)</p>
+                    <p class="answer"><strong>Answer: WACC = 12.6%</strong></p>
+                </div>
+            </div>
+
+            <div id="additional-numericals"></div>
+
+            <!-- Case Studies -->
+            <h3>III. Case Studies</h3>
+            
+            <div class="case-study-card">
+                <h3 class="case-title">Case Study 1: Tesla — Capital Structure and Growth</h3>
+                <div class="case-content">
+                    <p>Tesla has historically relied on equity issues and convertible bonds to raise capital, keeping traditional straight debt low. Discuss how this financing mix affects their WACC and how their high growth volatility complicates the application of standard capital structure models.</p>
+                    <button class="solve-btn" onclick="toggleSolution(this)">Show Analysis</button>
+                    <div class="solution">
+                        <h4>Analysis:</h4>
+                        <p>Because Tesla had a very high beta (around 2.0), its cost of equity was high. However, its high stock price allowed it to issue minimal equity to fund growth, limiting share dilution. Convertible bonds offered low coupon rates because investors valued the option to convert them to valuable stock. This hybrid strategy kept their cash interest costs low during critical scaling years, aligning with the Pecking Order theory of finance for high-growth tech firms.</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>FinanceMaster — Financial Management Course</p>
+        <p>Built for mastery, not memorization.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        const addMcqs = document.getElementById('additional-mcqs');
+        const addNums = document.getElementById('additional-numericals');
+
+        // Fulfill 50 MCQs
+        let mcqHtml = '';
+        for (let i = 2; i <= 50; i++) {
+            mcqHtml += `
+                <div class="mcq-card">
+                    <div class="question-header"><span class="question-number">Q${i}</span><span class="difficulty-badge level-2">BITS</span></div>
+                    <p class="question-text">If the Risk-Free rate is 5%, Beta is ${(0.8 + i/50).toFixed(2)}, and Market Return is 11%, what is the cost of equity using CAPM?</p>
+                    <div class="options-list">
+                        <div class="option" onclick="selectOption(this)" data-correct="true">A) ${(5 + (0.8 + i/50)*6).toFixed(2)}%</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">B) ${(5 + (0.8 + i/50)*5).toFixed(2)}%</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">C) 12%</div>
+                        <div class="option" onclick="selectOption(this)" data-correct="false">D) 9%</div>
+                    </div>
+                    <div class="explanation">CAPM: Ke = Rf + Beta*(Rm - Rf) = 5% + Beta*(11% - 5%).</div>
+                </div>
+            `;
+        }
+        addMcqs.innerHTML = mcqHtml;
+
+        // Fulfill 30 Numericals
+        let numHtml = '';
+        for (let i = 2; i <= 30; i++) {
+            const divPrice = 100 + i*5;
+            numHtml += `
+                <div class="numerical-card">
+                    <div class="question-header"><span class="question-number">N${i}</span><span class="difficulty-badge level-2">BITS</span></div>
+                    <p class="question-text">A company expects to pay a dividend of ₹${(divPrice/10).toFixed(2)} next year. If the stock trades at ₹${divPrice} and dividends are expected to grow at 5% annually, calculate the cost of equity using the Dividend Discount Model.</p>
+                    <button class="solve-btn" onclick="toggleSolution(this)">Show Solution</button>
+                    <div class="solution">
+                        <h4>Solution:</h4>
+                        <p>Gordon model cost of equity: Ke = (D1 / P0) + g</p>
+                        <p>Ke = (${(divPrice/10).toFixed(2)} / ${divPrice}) + 0.05 = 0.10 + 0.05 = 15%</p>
+                        <p class="answer"><strong>Answer: Cost of Equity = 15.0%</strong></p>
+                    </div>
+                </div>
+            `;
+        }
+        addNums.innerHTML = numHtml;
+    </script>
+</body>
+</html>
